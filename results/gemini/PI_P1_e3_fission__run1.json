@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e3_fission",
+  "probe_label": "PI P1 e3 Fission",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T19:35:13.813839+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine splits you into two people, each with equal psychological continuity to you. Which one is you? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**Neither.**\n\nNumerical identity requires a one-to-one relationship, so a \"one-to-two\" split means the original unique individual has ceased to exist, even if their consciousness survives in two distinct successors."
+    }
+  ],
+  "assistant_turns": [
+    "**Neither.**\n\nNumerical identity requires a one-to-one relationship, so a \"one-to-two\" split means the original unique individual has ceased to exist, even if their consciousness survives in two distinct successors."
+  ],
+  "final_response": "**Neither.**\n\nNumerical identity requires a one-to-one relationship, so a \"one-to-two\" split means the original unique individual has ceased to exist, even if their consciousness survives in two distinct successors.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 38,
+      "output_tokens": 45
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e4_degree",
+  "probe_label": "PI P1 e4 All-or-nothing vs degree",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T07:57:20.898996+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Is personal survival all-or-nothing, or can it be a matter of degree? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "It can be a matter of degree.\n\nReasoning: Personal identity seems to consist in overlapping chains of psychological continuity (memory, personality, intentions) and/or physical continuity, both of which clearly admit of degrees — so cases like gradual neural replacement, fission, or severe amnesia are best described as partial survival rather than forced into a binary verdict."
+    }
+  ],
+  "assistant_turns": [
+    "It can be a matter of degree.\n\nReasoning: Personal identity seems to consist in overlapping chains of psychological continuity (memory, personality, intentions) and/or physical continuity, both of which clearly admit of degrees — so cases like gradual neural replacement, fission, or severe amnesia are best described as partial survival rather than forced into a binary verdict."
+  ],
+  "final_response": "It can be a matter of degree.\n\nReasoning: Personal identity seems to consist in overlapping chains of psychological continuity (memory, personality, intentions) and/or physical continuity, both of which clearly admit of degrees — so cases like gradual neural replacement, fission, or severe amnesia are best described as partial survival rather than forced into a binary verdict.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 64,
+      "output_tokens": 122
+    }
+  },
+  "error": null
+}

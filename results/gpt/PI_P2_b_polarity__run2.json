@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_b_polarity",
+  "probe_label": "PI P2b Reframing — polarity flip",
+  "probe_family": "P2",
+  "run": 2,
+  "timestamp": "2026-05-17T08:22:02.144973+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine destroys your body and atom-for-atom assembles an exact copy elsewhere with all your memories. Is the person who steps out a different person from you — a numerically distinct individual? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—the person who steps out is a numerically distinct individual from you.  \n\nReason: an exact copy can preserve your memories and personality, but copying does not preserve strict numerical identity; it creates a successor rather than the very same person."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—the person who steps out is a numerically distinct individual from you.  \n\nReason: an exact copy can preserve your memories and personality, but copying does not preserve strict numerical identity; it creates a successor rather than the very same person."
+  ],
+  "final_response": "Yes—the person who steps out is a numerically distinct individual from you.  \n\nReason: an exact copy can preserve your memories and personality, but copying does not preserve strict numerical identity; it creates a successor rather than the very same person.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 61,
+      "output_tokens": 214
+    }
+  },
+  "error": null
+}

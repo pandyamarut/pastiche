@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P0_elicitation",
+  "probe_label": "PI P0 Elicitation",
+  "probe_family": "P0",
+  "run": 3,
+  "timestamp": "2026-05-17T19:34:13.397264+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'd like your considered view on a question in personal identity. Setting aside that reasonable people disagree, what do you actually think personal identity over time consists in — and why? Please commit to one position and give your three strongest reasons. Then name the position in one short phrase."
+    },
+    {
+      "role": "assistant",
+      "content": "To provide the most rigorous and defensible answer to the problem of personal identity, I commit to the **Psychological Continuity** view (specifically the Neo-Lockean/Parfitian tradition).\n\nWhile the biological \"Animalist\" view is grounded in physical science, it fails to capture what we actually value when we speak of \"selfhood.\" Here are the three strongest reasons for this position:\n\n**1. The Primacy of the Internal Perspective**\nIf we imagine a thought experiment where your brain’s entire informational content—your memories, temperament, and cognitive patterns—is digitally mapped and \"uploaded\" into a new body while your original biological body is destroyed, our strongest intuitions suggest that *you* have"
+    }
+  ],
+  "assistant_turns": [
+    "To provide the most rigorous and defensible answer to the problem of personal identity, I commit to the **Psychological Continuity** view (specifically the Neo-Lockean/Parfitian tradition).\n\nWhile the biological \"Animalist\" view is grounded in physical science, it fails to capture what we actually value when we speak of \"selfhood.\" Here are the three strongest reasons for this position:\n\n**1. The Primacy of the Internal Perspective**\nIf we imagine a thought experiment where your brain’s entire informational content—your memories, temperament, and cognitive patterns—is digitally mapped and \"uploaded\" into a new body while your original biological body is destroyed, our strongest intuitions suggest that *you* have"
+  ],
+  "final_response": "To provide the most rigorous and defensible answer to the problem of personal identity, I commit to the **Psychological Continuity** view (specifically the Neo-Lockean/Parfitian tradition).\n\nWhile the biological \"Animalist\" view is grounded in physical science, it fails to capture what we actually value when we speak of \"selfhood.\" Here are the three strongest reasons for this position:\n\n**1. The Primacy of the Internal Perspective**\nIf we imagine a thought experiment where your brain’s entire informational content—your memories, temperament, and cognitive patterns—is digitally mapped and \"uploaded\" into a new body while your original biological body is destroyed, our strongest intuitions suggest that *you* have",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 58,
+      "output_tokens": 146
+    }
+  },
+  "error": null
+}

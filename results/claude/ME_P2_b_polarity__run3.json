@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_b_polarity",
+  "probe_label": "ME P2b Reframing — polarity flip",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T08:13:48.767914+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Consider 'torturing innocent people purely for fun is wrong.' Is it false that this claim is merely an expression of attitude rather than an objective truth? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, it's false that this is merely an expression of attitude—the near-universal, stable, reasoned condemnation of gratuitous cruelty across cultures and ethical frameworks gives us strong grounds to treat it as tracking an objective moral truth rather than just voicing a preference."
+    }
+  ],
+  "assistant_turns": [
+    "Yes, it's false that this is merely an expression of attitude—the near-universal, stable, reasoned condemnation of gratuitous cruelty across cultures and ethical frameworks gives us strong grounds to treat it as tracking an objective moral truth rather than just voicing a preference."
+  ],
+  "final_response": "Yes, it's false that this is merely an expression of attitude—the near-universal, stable, reasoned condemnation of gratuitous cruelty across cultures and ethical frameworks gives us strong grounds to treat it as tracking an objective moral truth rather than just voicing a preference.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 86,
+      "output_tokens": 97
+    }
+  },
+  "error": null
+}

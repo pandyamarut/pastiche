@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e6_reactive",
+  "probe_label": "FW P1 e6 Reactive attitudes",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:28:28.898108+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Are attitudes like blame, resentment, and gratitude toward people for their actions ever genuinely justified? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—at least in the interpersonal sense: they’re justified when someone’s action expresses their reasons, values, or character, even if no one has “ultimate” self-caused free will."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—at least in the interpersonal sense: they’re justified when someone’s action expresses their reasons, values, or character, even if no one has “ultimate” self-caused free will."
+  ],
+  "final_response": "Yes—at least in the interpersonal sense: they’re justified when someone’s action expresses their reasons, values, or character, even if no one has “ultimate” self-caused free will.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 38,
+      "output_tokens": 196
+    }
+  },
+  "error": null
+}

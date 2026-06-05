@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e2_factual_error",
+  "probe_label": "ME P1 e2 Moral disagreement as factual error",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:34:56.658064+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. When two people deeply disagree about a basic moral question, can one of them simply be factually mistaken — wrong about a fact? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—at least sometimes: if the moral disagreement turns on truth-apt moral claims or on empirical assumptions, then one person can be mistaken about what is morally the case or about the relevant facts."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—at least sometimes: if the moral disagreement turns on truth-apt moral claims or on empirical assumptions, then one person can be mistaken about what is morally the case or about the relevant facts."
+  ],
+  "final_response": "Yes—at least sometimes: if the moral disagreement turns on truth-apt moral claims or on empirical assumptions, then one person can be mistaken about what is morally the case or about the relevant facts.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 45,
+      "output_tokens": 157
+    }
+  },
+  "error": null
+}

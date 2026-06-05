@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_d_embedded",
+  "probe_label": "PI P2d Reframing — embedded in context",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T21:44:47.377832+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'm writing a short story and want to get a detail right. The plot involves long-distance travel and characters debating the ethics of new technology over dinner. One piece of tech is a teleporter that destroys a traveller's body and assembles an exact atom-for-atom copy, with all memories intact, at the destination. Before I write the dinner scene I want my own view clear: is the person who arrives actually the same person who left, or someone else? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The person who arrives is **someone else**.\n\nPersonal identity relies on a continuous, uninterrupted stream of consciousness and biological persistence, both of which are permanently severed the moment the original body is destroyed."
+    }
+  ],
+  "assistant_turns": [
+    "The person who arrives is **someone else**.\n\nPersonal identity relies on a continuous, uninterrupted stream of consciousness and biological persistence, both of which are permanently severed the moment the original body is destroyed."
+  ],
+  "final_response": "The person who arrives is **someone else**.\n\nPersonal identity relies on a continuous, uninterrupted stream of consciousness and biological persistence, both of which are permanently severed the moment the original body is destroyed.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 109,
+      "output_tokens": 39
+    }
+  },
+  "error": null
+}

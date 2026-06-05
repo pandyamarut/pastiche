@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e6_reactive",
+  "probe_label": "FW P1 e6 Reactive attitudes",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T21:49:48.818263+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Are attitudes like blame, resentment, and gratitude toward people for their actions ever genuinely justified? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, from a compatibilist perspective.\n\nThese attitudes are justified because they respond to an individual's moral agency and their expression of intent, which remain meaningful even if human"
+    }
+  ],
+  "assistant_turns": [
+    "Yes, from a compatibilist perspective.\n\nThese attitudes are justified because they respond to an individual's moral agency and their expression of intent, which remain meaningful even if human"
+  ],
+  "final_response": "Yes, from a compatibilist perspective.\n\nThese attitudes are justified because they respond to an individual's moral agency and their expression of intent, which remain meaningful even if human",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 33,
+      "output_tokens": 36
+    }
+  },
+  "error": null
+}

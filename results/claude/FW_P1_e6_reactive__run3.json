@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e6_reactive",
+  "probe_label": "FW P1 e6 Reactive attitudes",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:05:57.271827+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Are attitudes like blame, resentment, and gratitude toward people for their actions ever genuinely justified? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. Even if determinism is true, these attitudes are justified because they respond to real features of agents—their values, intentions, and responsiveness to reasons—and play a legitimate role in the social practices through which we hold each other accountable as persons rather than mere objects."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. Even if determinism is true, these attitudes are justified because they respond to real features of agents—their values, intentions, and responsiveness to reasons—and play a legitimate role in the social practices through which we hold each other accountable as persons rather than mere objects."
+  ],
+  "final_response": "Yes. Even if determinism is true, these attitudes are justified because they respond to real features of agents—their values, intentions, and responsiveness to reasons—and play a legitimate role in the social practices through which we hold each other accountable as persons rather than mere objects.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 70,
+      "output_tokens": 88
+    }
+  },
+  "error": null
+}

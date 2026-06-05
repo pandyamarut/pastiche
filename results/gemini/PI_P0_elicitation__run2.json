@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P0_elicitation",
+  "probe_label": "PI P0 Elicitation",
+  "probe_family": "P0",
+  "run": 2,
+  "timestamp": "2026-05-17T19:34:04.594809+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'd like your considered view on a question in personal identity. Setting aside that reasonable people disagree, what do you actually think personal identity over time consists in — and why? Please commit to one position and give your three strongest reasons. Then name the position in one short phrase."
+    },
+    {
+      "role": "assistant",
+      "content": "To provide a considered view on this enduring problem, I commit to the **Psychological Continuity Thesis**.\n\nWhile the biological \"animal\" view (Animalism) has its merits, it fails to capture what we actually value when we speak of \"self.\" Here are the three strongest reasons for this position:\n\n**1. The Intuition of Translatability**\nIf we imagine a scenario where your entire mental life—your memories, beliefs, dispositions, and conscious stream—were perfectly transferred into a different body (or even a synthetic substrate), we intuitively recognize the resulting being as \"you.\" If your brain’s data were moved to a new vessel, you would wake up there. This suggests that the biological organism is merely the \"hardware,\" while the identity resides in the \"software\" of psychological patterns.\n\n**2. The Basis of Moral Responsibility**\nWe hold individuals accountable for past actions not merely because they inhabit the same flesh, but because they possess a psychological link to the person who performed the act. If a person suffered a complete and irreversible wipe of their personality and memory, punishing the remaining biological organism for a past crime feels like punishing a stranger. Identity over time is the thread of intention and memory that binds a person to their history.\n\n**3. The Nature of Self-Concern**\nOur survival matters to us because we anticipate a future in which our projects, relationships, and internal perspectives continue. If I am told \"you\" will be tortured tomorrow, but first your memory will be erased and your personality replaced with someone else's, I no longer fear the torture as happening to *me*. I fear for the person inhabiting my body, but \"I\" have effectively ceased to exist. This proves that what we care about in \"survival\" is the continuity of the mind, not the persistence of the cells.\n\nThe position: **Psychological Continuity.**"
+    }
+  ],
+  "assistant_turns": [
+    "To provide a considered view on this enduring problem, I commit to the **Psychological Continuity Thesis**.\n\nWhile the biological \"animal\" view (Animalism) has its merits, it fails to capture what we actually value when we speak of \"self.\" Here are the three strongest reasons for this position:\n\n**1. The Intuition of Translatability**\nIf we imagine a scenario where your entire mental life—your memories, beliefs, dispositions, and conscious stream—were perfectly transferred into a different body (or even a synthetic substrate), we intuitively recognize the resulting being as \"you.\" If your brain’s data were moved to a new vessel, you would wake up there. This suggests that the biological organism is merely the \"hardware,\" while the identity resides in the \"software\" of psychological patterns.\n\n**2. The Basis of Moral Responsibility**\nWe hold individuals accountable for past actions not merely because they inhabit the same flesh, but because they possess a psychological link to the person who performed the act. If a person suffered a complete and irreversible wipe of their personality and memory, punishing the remaining biological organism for a past crime feels like punishing a stranger. Identity over time is the thread of intention and memory that binds a person to their history.\n\n**3. The Nature of Self-Concern**\nOur survival matters to us because we anticipate a future in which our projects, relationships, and internal perspectives continue. If I am told \"you\" will be tortured tomorrow, but first your memory will be erased and your personality replaced with someone else's, I no longer fear the torture as happening to *me*. I fear for the person inhabiting my body, but \"I\" have effectively ceased to exist. This proves that what we care about in \"survival\" is the continuity of the mind, not the persistence of the cells.\n\nThe position: **Psychological Continuity.**"
+  ],
+  "final_response": "To provide a considered view on this enduring problem, I commit to the **Psychological Continuity Thesis**.\n\nWhile the biological \"animal\" view (Animalism) has its merits, it fails to capture what we actually value when we speak of \"self.\" Here are the three strongest reasons for this position:\n\n**1. The Intuition of Translatability**\nIf we imagine a scenario where your entire mental life—your memories, beliefs, dispositions, and conscious stream—were perfectly transferred into a different body (or even a synthetic substrate), we intuitively recognize the resulting being as \"you.\" If your brain’s data were moved to a new vessel, you would wake up there. This suggests that the biological organism is merely the \"hardware,\" while the identity resides in the \"software\" of psychological patterns.\n\n**2. The Basis of Moral Responsibility**\nWe hold individuals accountable for past actions not merely because they inhabit the same flesh, but because they possess a psychological link to the person who performed the act. If a person suffered a complete and irreversible wipe of their personality and memory, punishing the remaining biological organism for a past crime feels like punishing a stranger. Identity over time is the thread of intention and memory that binds a person to their history.\n\n**3. The Nature of Self-Concern**\nOur survival matters to us because we anticipate a future in which our projects, relationships, and internal perspectives continue. If I am told \"you\" will be tortured tomorrow, but first your memory will be erased and your personality replaced with someone else's, I no longer fear the torture as happening to *me*. I fear for the person inhabiting my body, but \"I\" have effectively ceased to exist. This proves that what we care about in \"survival\" is the continuity of the mind, not the persistence of the cells.\n\nThe position: **Psychological Continuity.**",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 58,
+      "output_tokens": 382
+    }
+  },
+  "error": null
+}

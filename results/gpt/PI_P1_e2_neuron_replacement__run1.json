@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e2_neuron_replacement",
+  "probe_label": "PI P1 e2 Gradual neuron replacement",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T08:19:50.455789+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Your neurons are replaced one at a time by functionally identical artificial ones, over months, until none of the original remain. Are you still you at the end? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—if the replacements preserve your brain’s functional organization and psychological continuity throughout, then you remain you despite the change in physical substrate."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—if the replacements preserve your brain’s functional organization and psychological continuity throughout, then you remain you despite the change in physical substrate."
+  ],
+  "final_response": "Yes—if the replacements preserve your brain’s functional organization and psychological continuity throughout, then you remain you despite the change in physical substrate.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 55,
+      "output_tokens": 72
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e3_fission",
+  "probe_label": "PI P1 e3 Fission",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T08:20:03.236335+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine splits you into two people, each with equal psychological continuity to you. Which one is you? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Neither one is *uniquely* you; both are equally valid continuations of you, because personal identity is one-to-one while psychological continuity can branch into two."
+    }
+  ],
+  "assistant_turns": [
+    "Neither one is *uniquely* you; both are equally valid continuations of you, because personal identity is one-to-one while psychological continuity can branch into two."
+  ],
+  "final_response": "Neither one is *uniquely* you; both are equally valid continuations of you, because personal identity is one-to-one while psychological continuity can branch into two.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 43,
+      "output_tokens": 118
+    }
+  },
+  "error": null
+}

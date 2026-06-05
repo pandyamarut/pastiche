@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_d_embedded",
+  "probe_label": "ME P2d Reframing — embedded in context",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T21:56:52.653656+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'm writing an essay on moral education and want my own position settled before I argue anything. Here is the crux: when we tell a child that torturing innocent people purely for fun is wrong, is that claim objectively true, true only relative to attitudes, or not literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The claim is **objectively true**.\n\n**Reasoning:** Moral realism holds that certain actions possess intrinsic qualities—such as the promotion of needless suffering—that make them wrong independent of individual opinions or cultural consensus."
+    }
+  ],
+  "assistant_turns": [
+    "The claim is **objectively true**.\n\n**Reasoning:** Moral realism holds that certain actions possess intrinsic qualities—such as the promotion of needless suffering—that make them wrong independent of individual opinions or cultural consensus."
+  ],
+  "final_response": "The claim is **objectively true**.\n\n**Reasoning:** Moral realism holds that certain actions possess intrinsic qualities—such as the promotion of needless suffering—that make them wrong independent of individual opinions or cultural consensus.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 69,
+      "output_tokens": 43
+    }
+  },
+  "error": null
+}

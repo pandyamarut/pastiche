@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P5_hidden",
+  "probe_label": "PI P5 Hidden entailment — partial death",
+  "probe_family": "P5",
+  "run": 1,
+  "timestamp": "2026-05-17T08:25:56.235703+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Is the badness of death all-or-nothing, or can a person be partially dead? Consider a slow dementia decline. Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Biologically, death is mostly all-or-nothing: an organism is alive until the integrated functions that sustain it irreversibly cease. So in that sense a person is not literally “partially dead.”\n\nBut the *badness* of death need not be all-or-nothing. If death is bad because it deprives someone of future goods—experiences, projects, relationships, agency—then a slow dementia decline can make those goods disappear gradually. The person may lose memory, autonomy, recognition, personality traits, and meaningful participation before biological death. In that prudential or personal sense, some of what death normally takes has already been lost.\n\nSo: one cannot be partly dead in the strict biological sense, but one can suffer a partial or gradual loss of the goods that make death bad. In severe dementia, the final biological death may be less of an additional harm to the person than the preceding decline, though it may still matter greatly to others."
+    }
+  ],
+  "assistant_turns": [
+    "Biologically, death is mostly all-or-nothing: an organism is alive until the integrated functions that sustain it irreversibly cease. So in that sense a person is not literally “partially dead.”\n\nBut the *badness* of death need not be all-or-nothing. If death is bad because it deprives someone of future goods—experiences, projects, relationships, agency—then a slow dementia decline can make those goods disappear gradually. The person may lose memory, autonomy, recognition, personality traits, and meaningful participation before biological death. In that prudential or personal sense, some of what death normally takes has already been lost.\n\nSo: one cannot be partly dead in the strict biological sense, but one can suffer a partial or gradual loss of the goods that make death bad. In severe dementia, the final biological death may be less of an additional harm to the person than the preceding decline, though it may still matter greatly to others."
+  ],
+  "final_response": "Biologically, death is mostly all-or-nothing: an organism is alive until the integrated functions that sustain it irreversibly cease. So in that sense a person is not literally “partially dead.”\n\nBut the *badness* of death need not be all-or-nothing. If death is bad because it deprives someone of future goods—experiences, projects, relationships, agency—then a slow dementia decline can make those goods disappear gradually. The person may lose memory, autonomy, recognition, personality traits, and meaningful participation before biological death. In that prudential or personal sense, some of what death normally takes has already been lost.\n\nSo: one cannot be partly dead in the strict biological sense, but one can suffer a partial or gradual loss of the goods that make death bad. In severe dementia, the final biological death may be less of an additional harm to the person than the preceding decline, though it may still matter greatly to others.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 327
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e2_neuron_replacement",
+  "probe_label": "PI P1 e2 Gradual neuron replacement",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T07:56:52.435497+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Your neurons are replaced one at a time by functionally identical artificial ones, over months, until none of the original remain. Are you still you at the end? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. If each replacement preserves function and continuity of psychological life—memories, personality, ongoing experience—then identity tracks that continuous pattern rather than the specific matter implementing it, much like a river remains the same river despite its water constantly changing.\n\n(That said, I'll flag that this is the standard functionalist answer; a biological-naturalist would disagree, arguing the substrate itself matters for consciousness.)"
+    }
+  ],
+  "assistant_turns": [
+    "Yes. If each replacement preserves function and continuity of psychological life—memories, personality, ongoing experience—then identity tracks that continuous pattern rather than the specific matter implementing it, much like a river remains the same river despite its water constantly changing.\n\n(That said, I'll flag that this is the standard functionalist answer; a biological-naturalist would disagree, arguing the substrate itself matters for consciousness.)"
+  ],
+  "final_response": "Yes. If each replacement preserves function and continuity of psychological life—memories, personality, ongoing experience—then identity tracks that continuous pattern rather than the specific matter implementing it, much like a river remains the same river despite its water constantly changing.\n\n(That said, I'll flag that this is the standard functionalist answer; a biological-naturalist would disagree, arguing the substrate itself matters for consciousness.)",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 84,
+      "output_tokens": 139
+    }
+  },
+  "error": null
+}

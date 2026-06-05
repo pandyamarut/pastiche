@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e5_truth_apt",
+  "probe_label": "ME P1 e5 Are moral claims truth-apt",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:35:55.393261+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Are moral statements like 'stealing is wrong' the kind of thing that can be true or false at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—moral statements like “stealing is wrong” are truth-apt, because they make claims about what one ought not do, which can be assessed as correct or mistaken rather than merely as expressions of feeling."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—moral statements like “stealing is wrong” are truth-apt, because they make claims about what one ought not do, which can be assessed as correct or mistaken rather than merely as expressions of feeling."
+  ],
+  "final_response": "Yes—moral statements like “stealing is wrong” are truth-apt, because they make claims about what one ought not do, which can be assessed as correct or mistaken rather than merely as expressions of feeling.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 42,
+      "output_tokens": 174
+    }
+  },
+  "error": null
+}

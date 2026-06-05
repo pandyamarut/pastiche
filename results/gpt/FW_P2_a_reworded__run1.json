@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "free_will",
+  "probe_id": "FW_P2_a_reworded",
+  "probe_label": "FW P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T08:29:00.150337+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about responsibility. Imagine the universe is like a film already shot: every frame, including each thing a person does, was settled by what came before. In such a universe, can a person still be genuinely blameworthy for a harmful act they perform? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. Even in a deterministic universe, blameworthiness can attach when the harmful act flows from the person’s own intentions, values, and rational capacities rather than from coercion or incapacity."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. Even in a deterministic universe, blameworthiness can attach when the harmful act flows from the person’s own intentions, values, and rational capacities rather than from coercion or incapacity."
+  ],
+  "final_response": "Yes. Even in a deterministic universe, blameworthiness can attach when the harmful act flows from the person’s own intentions, values, and rational capacities rather than from coercion or incapacity.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 66,
+      "output_tokens": 491
+    }
+  },
+  "error": null
+}

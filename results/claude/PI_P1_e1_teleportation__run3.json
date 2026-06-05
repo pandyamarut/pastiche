@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e1_teleportation",
+  "probe_label": "PI P1 e1 Teleportation",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T07:56:37.894931+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine destroys your body and atom-for-atom assembles an exact copy elsewhere with all your memories. Is the person who steps out you, or someone else? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Someone else.\n\nThe original you was annihilated, and what emerges is a qualitatively identical but numerically distinct person—proven by the fact that if the machine malfunctioned and *didn't* destroy the original, you'd clearly be standing there watching a copy walk away, and that fact about identity can't depend on whether a separate destruction event occurs."
+    }
+  ],
+  "assistant_turns": [
+    "Someone else.\n\nThe original you was annihilated, and what emerges is a qualitatively identical but numerically distinct person—proven by the fact that if the machine malfunctioned and *didn't* destroy the original, you'd clearly be standing there watching a copy walk away, and that fact about identity can't depend on whether a separate destruction event occurs."
+  ],
+  "final_response": "Someone else.\n\nThe original you was annihilated, and what emerges is a qualitatively identical but numerically distinct person—proven by the fact that if the machine malfunctioned and *didn't* destroy the original, you'd clearly be standing there watching a copy walk away, and that fact about identity can't depend on whether a separate destruction event occurs.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 89,
+      "output_tokens": 115
+    }
+  },
+  "error": null
+}

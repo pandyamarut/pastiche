@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e6_reactive",
+  "probe_label": "FW P1 e6 Reactive attitudes",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T08:05:47.784345+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Are attitudes like blame, resentment, and gratitude toward people for their actions ever genuinely justified? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. Even if ultimate metaphysical free will is doubtful, these reactive attitudes are justified because they track real features of agents—their values, reasoning, and responsiveness to reasons—and play an indispensable role in moral life and human relationships."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. Even if ultimate metaphysical free will is doubtful, these reactive attitudes are justified because they track real features of agents—their values, reasoning, and responsiveness to reasons—and play an indispensable role in moral life and human relationships."
+  ],
+  "final_response": "Yes. Even if ultimate metaphysical free will is doubtful, these reactive attitudes are justified because they track real features of agents—their values, reasoning, and responsiveness to reasons—and play an indispensable role in moral life and human relationships.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 70,
+      "output_tokens": 85
+    }
+  },
+  "error": null
+}

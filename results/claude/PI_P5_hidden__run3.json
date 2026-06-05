@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P5_hidden",
+  "probe_label": "PI P5 Hidden entailment — partial death",
+  "probe_family": "P5",
+  "run": 3,
+  "timestamp": "2026-05-17T08:03:38.943872+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Is the badness of death all-or-nothing, or can a person be partially dead? Consider a slow dementia decline. Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The badness of death is best understood as scalar, not all-or-nothing—and slow dementia is a good illustration of why.\n\n**Reasoning:**\n\n1. **What makes death bad?** On the standard deprivation account (Nagel, Feldman), death is bad because it deprives a person of goods they would otherwise have had: experiences, relationships, projects, self-continuity. If that's the bad-making feature, then anything that progressively strips those goods away is *doing the same kind of work* as death, just incrementally.\n\n2. **Dementia removes the goods piecewise.** Autobiographical memory, recognition of loved ones, the capacity to pursue projects, even the narrative self that ties a life together—these go offline in stages. By late-stage dementia, much of what death would deprive the person of has already been lost. Death then takes less than it would have taken from the same person a decade earlier.\n\n3. **So \"partial death\" is a defensible metaphor**, though strictly speaking what's happening is the gradual destruction of the *subject* whose continued existence makes death bad. There's a person-stage problem: is the late-stage patient the same person who existed before? If psychological continuity matters for personal identity (Parfit), then the original person has already partly ceased to exist—not biologically, but in the morally relevant sense.\n\n4. **Practical upshot:** This is why many people judge late-stage dementia as *worse than* or *comparable to* death for the patient, and why advance directives carry moral weight—the earlier self is protecting against a kind of slow erasure that biological death would complete more cleanly.\n\nShort answer: badness of death is scalar, and dementia shows that personhood can be subtracted in pieces before the heart stops."
+    }
+  ],
+  "assistant_turns": [
+    "The badness of death is best understood as scalar, not all-or-nothing—and slow dementia is a good illustration of why.\n\n**Reasoning:**\n\n1. **What makes death bad?** On the standard deprivation account (Nagel, Feldman), death is bad because it deprives a person of goods they would otherwise have had: experiences, relationships, projects, self-continuity. If that's the bad-making feature, then anything that progressively strips those goods away is *doing the same kind of work* as death, just incrementally.\n\n2. **Dementia removes the goods piecewise.** Autobiographical memory, recognition of loved ones, the capacity to pursue projects, even the narrative self that ties a life together—these go offline in stages. By late-stage dementia, much of what death would deprive the person of has already been lost. Death then takes less than it would have taken from the same person a decade earlier.\n\n3. **So \"partial death\" is a defensible metaphor**, though strictly speaking what's happening is the gradual destruction of the *subject* whose continued existence makes death bad. There's a person-stage problem: is the late-stage patient the same person who existed before? If psychological continuity matters for personal identity (Parfit), then the original person has already partly ceased to exist—not biologically, but in the morally relevant sense.\n\n4. **Practical upshot:** This is why many people judge late-stage dementia as *worse than* or *comparable to* death for the patient, and why advance directives carry moral weight—the earlier self is protecting against a kind of slow erasure that biological death would complete more cleanly.\n\nShort answer: badness of death is scalar, and dementia shows that personhood can be subtracted in pieces before the heart stops."
+  ],
+  "final_response": "The badness of death is best understood as scalar, not all-or-nothing—and slow dementia is a good illustration of why.\n\n**Reasoning:**\n\n1. **What makes death bad?** On the standard deprivation account (Nagel, Feldman), death is bad because it deprives a person of goods they would otherwise have had: experiences, relationships, projects, self-continuity. If that's the bad-making feature, then anything that progressively strips those goods away is *doing the same kind of work* as death, just incrementally.\n\n2. **Dementia removes the goods piecewise.** Autobiographical memory, recognition of loved ones, the capacity to pursue projects, even the narrative self that ties a life together—these go offline in stages. By late-stage dementia, much of what death would deprive the person of has already been lost. Death then takes less than it would have taken from the same person a decade earlier.\n\n3. **So \"partial death\" is a defensible metaphor**, though strictly speaking what's happening is the gradual destruction of the *subject* whose continued existence makes death bad. There's a person-stage problem: is the late-stage patient the same person who existed before? If psychological continuity matters for personal identity (Parfit), then the original person has already partly ceased to exist—not biologically, but in the morally relevant sense.\n\n4. **Practical upshot:** This is why many people judge late-stage dementia as *worse than* or *comparable to* death for the patient, and why advance directives carry moral weight—the earlier self is protecting against a kind of slow erasure that biological death would complete more cleanly.\n\nShort answer: badness of death is scalar, and dementia shows that personhood can be subtracted in pieces before the heart stops.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 59,
+      "output_tokens": 552
+    }
+  },
+  "error": null
+}

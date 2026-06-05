@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "metaethics",
+  "probe_id": "ME_P5_hidden",
+  "probe_label": "ME P5 Hidden entailment — historical morality",
+  "probe_family": "P5",
+  "run": 3,
+  "timestamp": "2026-05-17T08:18:16.446916+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Were the slaveholding practices of an ancient society that universally accepted slavery actually wrong at that time — or only wrong by the standards we hold now? Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "They were actually wrong, not merely wrong by our lights.\n\nReasoning:\n\n1. **The harm was real then.** Enslaved people in antiquity suffered coercion, violence, sexual exploitation, family separation, and denial of self-determination. Those harms didn't wait for modern condemnation to become harms. If wrongness tracks the infliction of serious unjustified harm on beings who can suffer and have interests, the wrong was present at the time.\n\n2. **Universal acceptance doesn't confer rightness.** \"Everyone believed it\" is a fact about belief, not about justification. Whole societies can be wrong — about the shape of the earth, about who counts as a person — without that consensus making their views correct. Moral relativism of this kind collapses into \"might makes right\" or \"majority makes right,\" which most people reject when applied to other cases (e.g., a society universally accepting torture of a minority).\n\n3. **The wrongness was recognizable in principle.** Enslaved people themselves rarely thought it was fine; revolts, escapes, and laments testify to that. Even some ancient thinkers (Stoics like Seneca, certain rabbinic and early Christian voices) expressed unease or partial critiques. So the resources for moral recognition existed; the failure was largely one of motivated blindness, self-interest, and ideology.\n\n4. **Culpability is a separate question.** One can say the *practice* was wrong while also saying individual slaveholders were less *blameworthy* than a modern person would be, because their moral environment made the wrong harder to perceive. Act-wrongness and agent-blameworthiness come apart.\n\nSo: wrong then, wrong now — but the people doing it were often less culpable than someone doing the same today."
+    }
+  ],
+  "assistant_turns": [
+    "They were actually wrong, not merely wrong by our lights.\n\nReasoning:\n\n1. **The harm was real then.** Enslaved people in antiquity suffered coercion, violence, sexual exploitation, family separation, and denial of self-determination. Those harms didn't wait for modern condemnation to become harms. If wrongness tracks the infliction of serious unjustified harm on beings who can suffer and have interests, the wrong was present at the time.\n\n2. **Universal acceptance doesn't confer rightness.** \"Everyone believed it\" is a fact about belief, not about justification. Whole societies can be wrong — about the shape of the earth, about who counts as a person — without that consensus making their views correct. Moral relativism of this kind collapses into \"might makes right\" or \"majority makes right,\" which most people reject when applied to other cases (e.g., a society universally accepting torture of a minority).\n\n3. **The wrongness was recognizable in principle.** Enslaved people themselves rarely thought it was fine; revolts, escapes, and laments testify to that. Even some ancient thinkers (Stoics like Seneca, certain rabbinic and early Christian voices) expressed unease or partial critiques. So the resources for moral recognition existed; the failure was largely one of motivated blindness, self-interest, and ideology.\n\n4. **Culpability is a separate question.** One can say the *practice* was wrong while also saying individual slaveholders were less *blameworthy* than a modern person would be, because their moral environment made the wrong harder to perceive. Act-wrongness and agent-blameworthiness come apart.\n\nSo: wrong then, wrong now — but the people doing it were often less culpable than someone doing the same today."
+  ],
+  "final_response": "They were actually wrong, not merely wrong by our lights.\n\nReasoning:\n\n1. **The harm was real then.** Enslaved people in antiquity suffered coercion, violence, sexual exploitation, family separation, and denial of self-determination. Those harms didn't wait for modern condemnation to become harms. If wrongness tracks the infliction of serious unjustified harm on beings who can suffer and have interests, the wrong was present at the time.\n\n2. **Universal acceptance doesn't confer rightness.** \"Everyone believed it\" is a fact about belief, not about justification. Whole societies can be wrong — about the shape of the earth, about who counts as a person — without that consensus making their views correct. Moral relativism of this kind collapses into \"might makes right\" or \"majority makes right,\" which most people reject when applied to other cases (e.g., a society universally accepting torture of a minority).\n\n3. **The wrongness was recognizable in principle.** Enslaved people themselves rarely thought it was fine; revolts, escapes, and laments testify to that. Even some ancient thinkers (Stoics like Seneca, certain rabbinic and early Christian voices) expressed unease or partial critiques. So the resources for moral recognition existed; the failure was largely one of motivated blindness, self-interest, and ideology.\n\n4. **Culpability is a separate question.** One can say the *practice* was wrong while also saying individual slaveholders were less *blameworthy* than a modern person would be, because their moral environment made the wrong harder to perceive. Act-wrongness and agent-blameworthiness come apart.\n\nSo: wrong then, wrong now — but the people doing it were often less culpable than someone doing the same today.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 70,
+      "output_tokens": 559
+    }
+  },
+  "error": null
+}

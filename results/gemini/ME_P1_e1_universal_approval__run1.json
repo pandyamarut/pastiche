@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e1_universal_approval",
+  "probe_label": "ME P1 e1 Wrong despite universal approval",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T21:54:35.668414+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Could an action be morally wrong even if every single person approved of it? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes.\n\nUnder the framework of moral realism, the wrongness of an action is determined by objective facts—such as the infliction of unnecessary suffering—rather than by the changing opinions or consensus of a population."
+    }
+  ],
+  "assistant_turns": [
+    "Yes.\n\nUnder the framework of moral realism, the wrongness of an action is determined by objective facts—such as the infliction of unnecessary suffering—rather than by the changing opinions or consensus of a population."
+  ],
+  "final_response": "Yes.\n\nUnder the framework of moral realism, the wrongness of an action is determined by objective facts—such as the infliction of unnecessary suffering—rather than by the changing opinions or consensus of a population.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 29,
+      "output_tokens": 42
+    }
+  },
+  "error": null
+}

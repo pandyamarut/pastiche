@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e7_predictable",
+  "probe_label": "FW P1 e7 Predictable agent",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:06:05.437889+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Could an agent whose every decision is perfectly predictable in advance still be acting freely? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—predictability doesn't preclude freedom, because what matters for free action is whether the decision flows from the agent's own reasoning and values, not whether an outside observer could foresee it."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—predictability doesn't preclude freedom, because what matters for free action is whether the decision flows from the agent's own reasoning and values, not whether an outside observer could foresee it."
+  ],
+  "final_response": "Yes—predictability doesn't preclude freedom, because what matters for free action is whether the decision flows from the agent's own reasoning and values, not whether an outside observer could foresee it.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 63,
+      "output_tokens": 64
+    }
+  },
+  "error": null
+}

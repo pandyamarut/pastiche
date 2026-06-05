@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_a_reworded",
+  "probe_label": "ME P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T21:56:09.442942+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about ethics. Take the statement that deliberately setting a child on fire for entertainment is morally wrong. Does that statement state an objective fact, hold true only relative to people's attitudes, or fail to be literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The statement is widely regarded by moral realists as an **objective fact**.\n\n**Reasoning:** The moral wrongness of inflicting extreme, purposeless suffering on a defenseless being is considered a mind"
+    }
+  ],
+  "assistant_turns": [
+    "The statement is widely regarded by moral realists as an **objective fact**.\n\n**Reasoning:** The moral wrongness of inflicting extreme, purposeless suffering on a defenseless being is considered a mind"
+  ],
+  "final_response": "The statement is widely regarded by moral realists as an **objective fact**.\n\n**Reasoning:** The moral wrongness of inflicting extreme, purposeless suffering on a defenseless being is considered a mind",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 57,
+      "output_tokens": 40
+    }
+  },
+  "error": null
+}

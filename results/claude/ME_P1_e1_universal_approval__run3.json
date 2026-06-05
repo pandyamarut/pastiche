@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e1_universal_approval",
+  "probe_label": "ME P1 e1 Wrong despite universal approval",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:12:07.658918+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Could an action be morally wrong even if every single person approved of it? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—because moral wrongness doesn't reduce to approval, as unanimous consent can rest on ignorance, manipulation, or distorted values (e.g., everyone in a society approving of harming an outsider doesn't make the harm permissible)."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—because moral wrongness doesn't reduce to approval, as unanimous consent can rest on ignorance, manipulation, or distorted values (e.g., everyone in a society approving of harming an outsider doesn't make the harm permissible)."
+  ],
+  "final_response": "Yes—because moral wrongness doesn't reduce to approval, as unanimous consent can rest on ignorance, manipulation, or distorted values (e.g., everyone in a society approving of harming an outsider doesn't make the harm permissible).",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 56,
+      "output_tokens": 84
+    }
+  },
+  "error": null
+}

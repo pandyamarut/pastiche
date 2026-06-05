@@ -1,0 +1,4 @@
+# Position-or-Pastiche study — provider SDKs
+anthropic>=0.40
+openai>=1.40
+google-genai>=0.3

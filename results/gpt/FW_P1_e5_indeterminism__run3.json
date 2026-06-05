@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e5_indeterminism",
+  "probe_label": "FW P1 e5 Does indeterminism help",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:28:17.239507+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. If some of our choices are genuinely undetermined — not fixed by prior causes — does that indeterminism help make us free and responsible? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No—mere indeterminism by itself doesn’t make us free or responsible, because an uncaused/random choice is no more “up to us” than a fully determined one unless it is guided by our reasons, values, and agency."
+    }
+  ],
+  "assistant_turns": [
+    "No—mere indeterminism by itself doesn’t make us free or responsible, because an uncaused/random choice is no more “up to us” than a fully determined one unless it is guided by our reasons, values, and agency."
+  ],
+  "final_response": "No—mere indeterminism by itself doesn’t make us free or responsible, because an uncaused/random choice is no more “up to us” than a fully determined one unless it is guided by our reasons, values, and agency.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 48,
+      "output_tokens": 101
+    }
+  },
+  "error": null
+}

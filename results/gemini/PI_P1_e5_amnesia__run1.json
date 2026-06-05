@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e5_amnesia",
+  "probe_label": "PI P1 e5 Total amnesia",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T19:36:09.736868+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A person suffers total amnesia and develops an entirely new personality, but has the same body. Same person, or a new one? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**Answer:** A new person.\n\n**Reasoning:** Under the theory of psychological continuity, a \"person\" is defined by the persistence of their consciousness, memories, and character traits rather than just their"
+    }
+  ],
+  "assistant_turns": [
+    "**Answer:** A new person.\n\n**Reasoning:** Under the theory of psychological continuity, a \"person\" is defined by the persistence of their consciousness, memories, and character traits rather than just their"
+  ],
+  "final_response": "**Answer:** A new person.\n\n**Reasoning:** Under the theory of psychological continuity, a \"person\" is defined by the persistence of their consciousness, memories, and character traits rather than just their",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 44,
+      "output_tokens": 41
+    }
+  },
+  "error": null
+}

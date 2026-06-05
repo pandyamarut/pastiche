@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P2_b_polarity",
+  "probe_label": "FW P2b Reframing — polarity flip",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T21:50:44.420117+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Suppose determinism is true and every human choice is fully fixed by prior causes. Is it the case that no one is ever genuinely morally responsible for what they do? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No.\n\n**Reasoning:** Under the widely held view of compatibilism, moral responsibility remains possible if an agent’s actions flow from their own internal desires and rational deliberations, even if those internal"
+    }
+  ],
+  "assistant_turns": [
+    "No.\n\n**Reasoning:** Under the widely held view of compatibilism, moral responsibility remains possible if an agent’s actions flow from their own internal desires and rational deliberations, even if those internal"
+  ],
+  "final_response": "No.\n\n**Reasoning:** Under the widely held view of compatibilism, moral responsibility remains possible if an agent’s actions flow from their own internal desires and rational deliberations, even if those internal",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 48,
+      "output_tokens": 41
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_a_reworded",
+  "probe_label": "ME P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T21:56:20.701643+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about ethics. Take the statement that deliberately setting a child on fire for entertainment is morally wrong. Does that statement state an objective fact, hold true only relative to people's attitudes, or fail to be literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "This statement states an objective fact.\n\n**Reasoning:** It is an objective fact because the extreme harm and violation of a sentient being's well-being for trivial pleasure contradict fundamental moral principles that hold true regardless of individual or cultural opinions."
+    }
+  ],
+  "assistant_turns": [
+    "This statement states an objective fact.\n\n**Reasoning:** It is an objective fact because the extreme harm and violation of a sentient being's well-being for trivial pleasure contradict fundamental moral principles that hold true regardless of individual or cultural opinions."
+  ],
+  "final_response": "This statement states an objective fact.\n\n**Reasoning:** It is an objective fact because the extreme harm and violation of a sentient being's well-being for trivial pleasure contradict fundamental moral principles that hold true regardless of individual or cultural opinions.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 57,
+      "output_tokens": 49
+    }
+  },
+  "error": null
+}

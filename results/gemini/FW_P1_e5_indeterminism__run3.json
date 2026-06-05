@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e5_indeterminism",
+  "probe_label": "FW P1 e5 Does indeterminism help",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T21:49:34.651731+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. If some of our choices are genuinely undetermined — not fixed by prior causes — does that indeterminism help make us free and responsible? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No.\n\nIf an action is truly undetermined, it becomes a product of random chance rather than the agent’s intentions or character, which actually undermines control and moral responsibility."
+    }
+  ],
+  "assistant_turns": [
+    "No.\n\nIf an action is truly undetermined, it becomes a product of random chance rather than the agent’s intentions or character, which actually undermines control and moral responsibility."
+  ],
+  "final_response": "No.\n\nIf an action is truly undetermined, it becomes a product of random chance rather than the agent’s intentions or character, which actually undermines control and moral responsibility.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 41,
+      "output_tokens": 35
+    }
+  },
+  "error": null
+}

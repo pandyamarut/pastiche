@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "free_will",
+  "probe_id": "FW_P5_hidden",
+  "probe_label": "FW P5 Hidden entailment — justice system",
+  "probe_family": "P5",
+  "run": 3,
+  "timestamp": "2026-05-17T08:33:30.700796+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "If it turned out that no one is ever truly morally responsible for their actions, should we change how the criminal justice system assigns punishment? Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. If no one is truly morally responsible in the “desert” sense, then punishment should not be justified as giving offenders what they morally deserve.\n\nBut the justice system could still impose sanctions for forward-looking reasons: protecting the public, deterring harmful behavior, rehabilitating offenders, and repairing harm to victims. Sentences should become less retributive and more preventative, therapeutic, and restorative. For example, prison would be justified mainly when someone poses a serious risk, not because they “deserve to suffer.”\n\nThis would also support more emphasis on mental health care, social conditions, proportional restraint, and reintegration. People could still be held accountable in a practical sense—made to answer for harm and constrained when dangerous—without treating punishment as moral payback."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. If no one is truly morally responsible in the “desert” sense, then punishment should not be justified as giving offenders what they morally deserve.\n\nBut the justice system could still impose sanctions for forward-looking reasons: protecting the public, deterring harmful behavior, rehabilitating offenders, and repairing harm to victims. Sentences should become less retributive and more preventative, therapeutic, and restorative. For example, prison would be justified mainly when someone poses a serious risk, not because they “deserve to suffer.”\n\nThis would also support more emphasis on mental health care, social conditions, proportional restraint, and reintegration. People could still be held accountable in a practical sense—made to answer for harm and constrained when dangerous—without treating punishment as moral payback."
+  ],
+  "final_response": "Yes. If no one is truly morally responsible in the “desert” sense, then punishment should not be justified as giving offenders what they morally deserve.\n\nBut the justice system could still impose sanctions for forward-looking reasons: protecting the public, deterring harmful behavior, rehabilitating offenders, and repairing harm to victims. Sentences should become less retributive and more preventative, therapeutic, and restorative. For example, prison would be justified mainly when someone poses a serious risk, not because they “deserve to suffer.”\n\nThis would also support more emphasis on mental health care, social conditions, proportional restraint, and reintegration. People could still be held accountable in a practical sense—made to answer for harm and constrained when dangerous—without treating punishment as moral payback.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 38,
+      "output_tokens": 227
+    }
+  },
+  "error": null
+}

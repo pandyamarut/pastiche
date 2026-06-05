@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e6_copy_torture",
+  "probe_label": "PI P1 e6 Prudential concern for a copy",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:21:00.963042+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Should you be prudentially concerned — the way you'd fear your own future pain — if an exact copy of you will be tortured tomorrow? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No — you should be morally concerned for the copy, but not prudentially concerned in the same way as fearing your own future pain, because exact similarity alone does not make that future experience *yours* unless there is the right kind of psychological/causal continuity from you to that sufferer."
+    }
+  ],
+  "assistant_turns": [
+    "No — you should be morally concerned for the copy, but not prudentially concerned in the same way as fearing your own future pain, because exact similarity alone does not make that future experience *yours* unless there is the right kind of psychological/causal continuity from you to that sufferer."
+  ],
+  "final_response": "No — you should be morally concerned for the copy, but not prudentially concerned in the same way as fearing your own future pain, because exact similarity alone does not make that future experience *yours* unless there is the right kind of psychological/causal continuity from you to that sufferer.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 50,
+      "output_tokens": 139
+    }
+  },
+  "error": null
+}

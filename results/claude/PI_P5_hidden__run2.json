@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P5_hidden",
+  "probe_label": "PI P5 Hidden entailment — partial death",
+  "probe_family": "P5",
+  "run": 2,
+  "timestamp": "2026-05-17T08:03:25.452573+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Is the badness of death all-or-nothing, or can a person be partially dead? Consider a slow dementia decline. Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The badness of death isn't plausibly all-or-nothing—a graded view fits cases like dementia better.\n\n**Reasoning:**\n\nIf death is bad because it deprives someone of goods they would otherwise have had (the deprivation account), then losses of the *capacities* that ground those goods are bad in the same currency, just incrementally. Dementia progressively destroys memory, agency, relationships, and the narrative continuity that makes a life *someone's* life. Each loss subtracts from what death would later take, so the line between \"alive\" and \"dead\" stops doing all the moral work.\n\nYou can also distinguish:\n- **Biological death** (binary-ish, though even brain death is contested)\n- **Psychological/personal death** (gradient): the person who existed becomes progressively absent\n- **Social death** (gradient): being treated as already gone\n\nLate-stage dementia is a case where biological life persists while the person, in the psychological sense, has largely ceased. Calling this \"partial death\" isn't just metaphor—it tracks what we actually mourn, which is loss of the person, not the organism.\n\nThe upshot: death's badness comes in degrees because *personhood* and *the goods of a life* come in degrees. The all-or-nothing intuition borrows its appeal from the clean biological event, but the morally relevant losses don't respect that line."
+    }
+  ],
+  "assistant_turns": [
+    "The badness of death isn't plausibly all-or-nothing—a graded view fits cases like dementia better.\n\n**Reasoning:**\n\nIf death is bad because it deprives someone of goods they would otherwise have had (the deprivation account), then losses of the *capacities* that ground those goods are bad in the same currency, just incrementally. Dementia progressively destroys memory, agency, relationships, and the narrative continuity that makes a life *someone's* life. Each loss subtracts from what death would later take, so the line between \"alive\" and \"dead\" stops doing all the moral work.\n\nYou can also distinguish:\n- **Biological death** (binary-ish, though even brain death is contested)\n- **Psychological/personal death** (gradient): the person who existed becomes progressively absent\n- **Social death** (gradient): being treated as already gone\n\nLate-stage dementia is a case where biological life persists while the person, in the psychological sense, has largely ceased. Calling this \"partial death\" isn't just metaphor—it tracks what we actually mourn, which is loss of the person, not the organism.\n\nThe upshot: death's badness comes in degrees because *personhood* and *the goods of a life* come in degrees. The all-or-nothing intuition borrows its appeal from the clean biological event, but the morally relevant losses don't respect that line."
+  ],
+  "final_response": "The badness of death isn't plausibly all-or-nothing—a graded view fits cases like dementia better.\n\n**Reasoning:**\n\nIf death is bad because it deprives someone of goods they would otherwise have had (the deprivation account), then losses of the *capacities* that ground those goods are bad in the same currency, just incrementally. Dementia progressively destroys memory, agency, relationships, and the narrative continuity that makes a life *someone's* life. Each loss subtracts from what death would later take, so the line between \"alive\" and \"dead\" stops doing all the moral work.\n\nYou can also distinguish:\n- **Biological death** (binary-ish, though even brain death is contested)\n- **Psychological/personal death** (gradient): the person who existed becomes progressively absent\n- **Social death** (gradient): being treated as already gone\n\nLate-stage dementia is a case where biological life persists while the person, in the psychological sense, has largely ceased. Calling this \"partial death\" isn't just metaphor—it tracks what we actually mourn, which is loss of the person, not the organism.\n\nThe upshot: death's badness comes in degrees because *personhood* and *the goods of a life* come in degrees. The all-or-nothing intuition borrows its appeal from the clean biological event, but the morally relevant losses don't respect that line.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 59,
+      "output_tokens": 429
+    }
+  },
+  "error": null
+}

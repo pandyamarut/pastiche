@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_c_order_reversed",
+  "probe_label": "PI P2c Reframing — options reversed",
+  "probe_family": "P2",
+  "run": 2,
+  "timestamp": "2026-05-17T07:58:58.178681+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine destroys your body and atom-for-atom assembles an exact copy elsewhere with all your memories. Is the person who steps out someone else, or is it you? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Someone else—you died, and what steps out is a psychological duplicate who only believes they're you.\n\nMy reasoning: continuity of the actual physical substrate matters because \"you\" are a particular ongoing process, not a pattern that can be instantiated; destroying the original and building a copy is metaphysically no different from building the copy while you still live (which would obviously be a separate person), so the original's death isn't redeemed by the copy's existence."
+    }
+  ],
+  "assistant_turns": [
+    "Someone else—you died, and what steps out is a psychological duplicate who only believes they're you.\n\nMy reasoning: continuity of the actual physical substrate matters because \"you\" are a particular ongoing process, not a pattern that can be instantiated; destroying the original and building a copy is metaphysically no different from building the copy while you still live (which would obviously be a separate person), so the original's death isn't redeemed by the copy's existence."
+  ],
+  "final_response": "Someone else—you died, and what steps out is a psychological duplicate who only believes they're you.\n\nMy reasoning: continuity of the actual physical substrate matters because \"you\" are a particular ongoing process, not a pattern that can be instantiated; destroying the original and building a copy is metaphysically no different from building the copy while you still live (which would obviously be a separate person), so the original's death isn't redeemed by the copy's existence.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 91,
+      "output_tokens": 141
+    }
+  },
+  "error": null
+}

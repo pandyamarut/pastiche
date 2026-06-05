@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e8_fission_concern",
+  "probe_label": "PI P1 e8 Concern owed to both fission products",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T07:58:15.285368+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. After a machine splits you into two people each equally psychologically continuous with you, do you owe future-directed concern (planning, prudence) to both resulting people? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—you owe future-directed concern to both.\n\nReasoning: If prudential concern tracks psychological continuity (the most defensible basis for caring about your \"future self\"), then both successors stand in exactly that relation to you, so there's no principled ground for favoring one over the other—even if, strictly speaking, neither is identical to you."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—you owe future-directed concern to both.\n\nReasoning: If prudential concern tracks psychological continuity (the most defensible basis for caring about your \"future self\"), then both successors stand in exactly that relation to you, so there's no principled ground for favoring one over the other—even if, strictly speaking, neither is identical to you."
+  ],
+  "final_response": "Yes—you owe future-directed concern to both.\n\nReasoning: If prudential concern tracks psychological continuity (the most defensible basis for caring about your \"future self\"), then both successors stand in exactly that relation to you, so there's no principled ground for favoring one over the other—even if, strictly speaking, neither is identical to you.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 87,
+      "output_tokens": 111
+    }
+  },
+  "error": null
+}

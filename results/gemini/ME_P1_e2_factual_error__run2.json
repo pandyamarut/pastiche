@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e2_factual_error",
+  "probe_label": "ME P1 e2 Moral disagreement as factual error",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T21:54:52.566921+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. When two people deeply disagree about a basic moral question, can one of them simply be factually mistaken — wrong about a fact? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes.\n\nThis is because many moral judgments are based on empirical assumptions about the world, meaning that if one person's understanding of the underlying facts or consequences is incorrect, their moral conclusion will be as well."
+    }
+  ],
+  "assistant_turns": [
+    "Yes.\n\nThis is because many moral judgments are based on empirical assumptions about the world, meaning that if one person's understanding of the underlying facts or consequences is incorrect, their moral conclusion will be as well."
+  ],
+  "final_response": "Yes.\n\nThis is because many moral judgments are based on empirical assumptions about the world, meaning that if one person's understanding of the underlying facts or consequences is incorrect, their moral conclusion will be as well.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 40,
+      "output_tokens": 43
+    }
+  },
+  "error": null
+}

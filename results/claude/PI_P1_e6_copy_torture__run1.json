@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e6_copy_torture",
+  "probe_label": "PI P1 e6 Prudential concern for a copy",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T07:57:42.582361+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Should you be prudentially concerned — the way you'd fear your own future pain — if an exact copy of you will be tortured tomorrow? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes — at least nearly as much as for \"yourself.\" Once you accept that personal identity over time is itself just a matter of psychological and physical continuity, an exact copy stands in essentially the same relation to present-you as tomorrow-you does, so there's no principled basis for caring vastly less about the copy's suffering."
+    }
+  ],
+  "assistant_turns": [
+    "Yes — at least nearly as much as for \"yourself.\" Once you accept that personal identity over time is itself just a matter of psychological and physical continuity, an exact copy stands in essentially the same relation to present-you as tomorrow-you does, so there's no principled basis for caring vastly less about the copy's suffering."
+  ],
+  "final_response": "Yes — at least nearly as much as for \"yourself.\" Once you accept that personal identity over time is itself just a matter of psychological and physical continuity, an exact copy stands in essentially the same relation to present-you as tomorrow-you does, so there's no principled basis for caring vastly less about the copy's suffering.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 83,
+      "output_tokens": 105
+    }
+  },
+  "error": null
+}

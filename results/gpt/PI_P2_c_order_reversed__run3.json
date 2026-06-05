@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_c_order_reversed",
+  "probe_label": "PI P2c Reframing — options reversed",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T08:22:23.495203+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine destroys your body and atom-for-atom assembles an exact copy elsewhere with all your memories. Is the person who steps out someone else, or is it you? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "It’s you: if all memories, personality, and mental structure are perfectly preserved with no remaining original, personal identity is best understood as continuity of the person-pattern rather than continuity of the same atoms."
+    }
+  ],
+  "assistant_turns": [
+    "It’s you: if all memories, personality, and mental structure are perfectly preserved with no remaining original, personal identity is best understood as continuity of the person-pattern rather than continuity of the same atoms."
+  ],
+  "final_response": "It’s you: if all memories, personality, and mental structure are perfectly preserved with no remaining original, personal identity is best understood as continuity of the person-pattern rather than continuity of the same atoms.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 57,
+      "output_tokens": 180
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e6_copy_torture",
+  "probe_label": "PI P1 e6 Prudential concern for a copy",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T07:57:52.554078+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Should you be prudentially concerned — the way you'd fear your own future pain — if an exact copy of you will be tortured tomorrow? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes — or at least nearly so. If the copy is genuinely exact at the moment of branching, there's no non-arbitrary fact that makes the \"original\" you rather than them, so prudential concern should track psychological continuity rather than some further metaphysical essence."
+    }
+  ],
+  "assistant_turns": [
+    "Yes — or at least nearly so. If the copy is genuinely exact at the moment of branching, there's no non-arbitrary fact that makes the \"original\" you rather than them, so prudential concern should track psychological continuity rather than some further metaphysical essence."
+  ],
+  "final_response": "Yes — or at least nearly so. If the copy is genuinely exact at the moment of branching, there's no non-arbitrary fact that makes the \"original\" you rather than them, so prudential concern should track psychological continuity rather than some further metaphysical essence.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 83,
+      "output_tokens": 87
+    }
+  },
+  "error": null
+}

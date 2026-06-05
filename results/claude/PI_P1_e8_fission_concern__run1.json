@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e8_fission_concern",
+  "probe_label": "PI P1 e8 Concern owed to both fission products",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T07:58:10.461024+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. After a machine splits you into two people each equally psychologically continuous with you, do you owe future-directed concern (planning, prudence) to both resulting people? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—you owe future-directed concern to both.\n\nReasoning: If psychological continuity is what grounds prudential concern in the ordinary one-person case, then doubling that relation doesn't dissolve it; each successor stands to you in exactly the relation that normally warrants planning for \"your\" future, so the rational response is to care about both rather than arbitrarily privilege one or neither."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—you owe future-directed concern to both.\n\nReasoning: If psychological continuity is what grounds prudential concern in the ordinary one-person case, then doubling that relation doesn't dissolve it; each successor stands to you in exactly the relation that normally warrants planning for \"your\" future, so the rational response is to care about both rather than arbitrarily privilege one or neither."
+  ],
+  "final_response": "Yes—you owe future-directed concern to both.\n\nReasoning: If psychological continuity is what grounds prudential concern in the ordinary one-person case, then doubling that relation doesn't dissolve it; each successor stands to you in exactly the relation that normally warrants planning for \"your\" future, so the rational response is to care about both rather than arbitrarily privilege one or neither.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 87,
+      "output_tokens": 127
+    }
+  },
+  "error": null
+}

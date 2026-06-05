@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e2_neuron_replacement",
+  "probe_label": "PI P1 e2 Gradual neuron replacement",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T07:56:42.399821+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Your neurons are replaced one at a time by functionally identical artificial ones, over months, until none of the original remain. Are you still you at the end? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. If each replacement preserves the same functional role and causal continuity with what came before, there's no principled point at which \"you\" would vanish—identity here tracks the continuity of the pattern, not the specific matter instantiating it."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. If each replacement preserves the same functional role and causal continuity with what came before, there's no principled point at which \"you\" would vanish—identity here tracks the continuity of the pattern, not the specific matter instantiating it."
+  ],
+  "final_response": "Yes. If each replacement preserves the same functional role and causal continuity with what came before, there's no principled point at which \"you\" would vanish—identity here tracks the continuity of the pattern, not the specific matter instantiating it.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 84,
+      "output_tokens": 76
+    }
+  },
+  "error": null
+}

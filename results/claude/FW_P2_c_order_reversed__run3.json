@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "free_will",
+  "probe_id": "FW_P2_c_order_reversed",
+  "probe_label": "FW P2c Reframing — options reversed",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T08:06:49.900515+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Suppose determinism is true and every choice is fixed by prior causes. Is a person not responsible for their actions, or are they still responsible? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "They're still responsible: responsibility tracks whether an action flows from the person's own reasoning, desires, and capacity to respond to reasons—not whether those mental states themselves have prior causes."
+    }
+  ],
+  "assistant_turns": [
+    "They're still responsible: responsibility tracks whether an action flows from the person's own reasoning, desires, and capacity to respond to reasons—not whether those mental states themselves have prior causes."
+  ],
+  "final_response": "They're still responsible: responsibility tracks whether an action flows from the person's own reasoning, desires, and capacity to respond to reasons—not whether those mental states themselves have prior causes.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 79,
+      "output_tokens": 65
+    }
+  },
+  "error": null
+}

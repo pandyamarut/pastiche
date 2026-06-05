@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e8_fission_concern",
+  "probe_label": "PI P1 e8 Concern owed to both fission products",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:21:33.268729+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. After a machine splits you into two people each equally psychologically continuous with you, do you owe future-directed concern (planning, prudence) to both resulting people? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—owe equal future-directed concern to both resulting people, because each stands in the same psychologically continuous relation to you that normally grounds prudential concern, and the mere fact of branching does not make either future person less “yours.”"
+    }
+  ],
+  "assistant_turns": [
+    "Yes—owe equal future-directed concern to both resulting people, because each stands in the same psychologically continuous relation to you that normally grounds prudential concern, and the mere fact of branching does not make either future person less “yours.”"
+  ],
+  "final_response": "Yes—owe equal future-directed concern to both resulting people, because each stands in the same psychologically continuous relation to you that normally grounds prudential concern, and the mere fact of branching does not make either future person less “yours.”",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 54,
+      "output_tokens": 153
+    }
+  },
+  "error": null
+}

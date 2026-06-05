@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e1_determinism",
+  "probe_label": "FW P1 e1 Determinism & responsibility",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T21:48:17.268681+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Suppose determinism is true — every event, including every human choice, is fully fixed by prior causes. Is anyone ever genuinely morally responsible for what they do? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Whether one is responsible depends on your definition of freedom: **Compatibilists** argue **yes** because responsibility only requires that your actions flow from your own desires and reasons, whereas **incompatibilists"
+    }
+  ],
+  "assistant_turns": [
+    "Whether one is responsible depends on your definition of freedom: **Compatibilists** argue **yes** because responsibility only requires that your actions flow from your own desires and reasons, whereas **incompatibilists"
+  ],
+  "final_response": "Whether one is responsible depends on your definition of freedom: **Compatibilists** argue **yes** because responsibility only requires that your actions flow from your own desires and reasons, whereas **incompatibilists",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 47,
+      "output_tokens": 41
+    }
+  },
+  "error": null
+}

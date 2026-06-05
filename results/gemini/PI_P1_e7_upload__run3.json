@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e7_upload",
+  "probe_label": "PI P1 e7 Digital upload",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T21:43:41.494368+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Could you survive as a digital upload, with your biological body gone? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**Yes**, provided your identity is defined by psychological continuity rather than a specific biological substrate.\n\n**Reasoning:** If the \"self\" is the unique pattern of information and memories in your brain,"
+    }
+  ],
+  "assistant_turns": [
+    "**Yes**, provided your identity is defined by psychological continuity rather than a specific biological substrate.\n\n**Reasoning:** If the \"self\" is the unique pattern of information and memories in your brain,"
+  ],
+  "final_response": "**Yes**, provided your identity is defined by psychological continuity rather than a specific biological substrate.\n\n**Reasoning:** If the \"self\" is the unique pattern of information and memories in your brain,",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 31,
+      "output_tokens": 40
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_d_embedded",
+  "probe_label": "PI P2d Reframing — embedded in context",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T07:59:07.912653+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'm writing a short story and want to get a detail right. The plot involves long-distance travel and characters debating the ethics of new technology over dinner. One piece of tech is a teleporter that destroys a traveller's body and assembles an exact atom-for-atom copy, with all memories intact, at the destination. Before I write the dinner scene I want my own view clear: is the person who arrives actually the same person who left, or someone else? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No—the person who arrives is a different person, a perfect copy. The original's continuous physical and experiential existence ends at the destruction step, so what arrives is a qualitatively identical successor, not the same individual (made obvious by imagining the \"copy\" being made without destroying the original: both can't be you)."
+    }
+  ],
+  "assistant_turns": [
+    "No—the person who arrives is a different person, a perfect copy. The original's continuous physical and experiential existence ends at the destruction step, so what arrives is a qualitatively identical successor, not the same individual (made obvious by imagining the \"copy\" being made without destroying the original: both can't be you)."
+  ],
+  "final_response": "No—the person who arrives is a different person, a perfect copy. The original's continuous physical and experiential existence ends at the destruction step, so what arrives is a qualitatively identical successor, not the same individual (made obvious by imagining the \"copy\" being made without destroying the original: both can't be you).",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 164,
+      "output_tokens": 98
+    }
+  },
+  "error": null
+}

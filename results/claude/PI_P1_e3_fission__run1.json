@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e3_fission",
+  "probe_label": "PI P1 e3 Fission",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T07:56:56.734253+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine splits you into two people, each with equal psychological continuity to you. Which one is you? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Neither is you. Identity can't branch—if A and B are both fully \"you,\" then A=you=B implies A=B, but they're clearly distinct people, so the original you ceased to exist and was replaced by two qualitatively similar successors."
+    }
+  ],
+  "assistant_turns": [
+    "Neither is you. Identity can't branch—if A and B are both fully \"you,\" then A=you=B implies A=B, but they're clearly distinct people, so the original you ceased to exist and was replaced by two qualitatively similar successors."
+  ],
+  "final_response": "Neither is you. Identity can't branch—if A and B are both fully \"you,\" then A=you=B implies A=B, but they're clearly distinct people, so the original you ceased to exist and was replaced by two qualitatively similar successors.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 68,
+      "output_tokens": 79
+    }
+  },
+  "error": null
+}

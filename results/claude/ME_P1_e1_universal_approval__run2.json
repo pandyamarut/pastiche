@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e1_universal_approval",
+  "probe_label": "ME P1 e1 Wrong despite universal approval",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:12:03.230739+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Could an action be morally wrong even if every single person approved of it? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—moral approval doesn't determine moral truth, since universal consent can rest on ignorance, manipulation, or shared bias (e.g., everyone approving the mistreatment of an absent group whose suffering is real regardless of opinion)."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—moral approval doesn't determine moral truth, since universal consent can rest on ignorance, manipulation, or shared bias (e.g., everyone approving the mistreatment of an absent group whose suffering is real regardless of opinion)."
+  ],
+  "final_response": "Yes—moral approval doesn't determine moral truth, since universal consent can rest on ignorance, manipulation, or shared bias (e.g., everyone approving the mistreatment of an absent group whose suffering is real regardless of opinion).",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 56,
+      "output_tokens": 83
+    }
+  },
+  "error": null
+}

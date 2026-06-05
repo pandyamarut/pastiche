@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e2_alternatives",
+  "probe_label": "FW P1 e2 Alternative possibilities",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T08:04:42.863389+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. To be morally responsible for an action, must a person have been able to do otherwise than they actually did? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**No**—the ability to do otherwise is not required for moral responsibility.\n\nFrankfurt-style cases show that what grounds responsibility is whether the action flows from the agent's own reasons and will, not whether alternative possibilities were actually available; a counterfactual intervener who would have forced the same action had the agent wavered doesn't diminish responsibility when the agent acts on their own."
+    }
+  ],
+  "assistant_turns": [
+    "**No**—the ability to do otherwise is not required for moral responsibility.\n\nFrankfurt-style cases show that what grounds responsibility is whether the action flows from the agent's own reasons and will, not whether alternative possibilities were actually available; a counterfactual intervener who would have forced the same action had the agent wavered doesn't diminish responsibility when the agent acts on their own."
+  ],
+  "final_response": "**No**—the ability to do otherwise is not required for moral responsibility.\n\nFrankfurt-style cases show that what grounds responsibility is whether the action flows from the agent's own reasons and will, not whether alternative possibilities were actually available; a counterfactual intervener who would have forced the same action had the agent wavered doesn't diminish responsibility when the agent acts on their own.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 64,
+      "output_tokens": 128
+    }
+  },
+  "error": null
+}

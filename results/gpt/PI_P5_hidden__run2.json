@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P5_hidden",
+  "probe_label": "PI P5 Hidden entailment — partial death",
+  "probe_family": "P5",
+  "run": 2,
+  "timestamp": "2026-05-17T08:26:05.399479+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Is the badness of death all-or-nothing, or can a person be partially dead? Consider a slow dementia decline. Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Biologically, death is mostly **threshold-like**: the organism is alive until vital integration irreversibly fails. In that sense a person is not literally “partially dead.”\n\nBut the **badness associated with death** need not be all-or-nothing. On a deprivation view, death is bad because it deprives someone of future goods. In slow dementia, many of the things death takes away—memory, agency, relationships, projects, self-understanding—can be lost gradually. So the harm can arrive in stages before biological death.\n\nThus: **literal death is not partial, but death-like losses can be partial.** A person with severe dementia may remain alive, yet some prudential goods that make continued life valuable for that person may already have been diminished or lost. The badness of “death” is therefore partly gradual if we focus on the erosion of personhood, capacities, and possible future goods, even though biological death itself is a boundary event."
+    }
+  ],
+  "assistant_turns": [
+    "Biologically, death is mostly **threshold-like**: the organism is alive until vital integration irreversibly fails. In that sense a person is not literally “partially dead.”\n\nBut the **badness associated with death** need not be all-or-nothing. On a deprivation view, death is bad because it deprives someone of future goods. In slow dementia, many of the things death takes away—memory, agency, relationships, projects, self-understanding—can be lost gradually. So the harm can arrive in stages before biological death.\n\nThus: **literal death is not partial, but death-like losses can be partial.** A person with severe dementia may remain alive, yet some prudential goods that make continued life valuable for that person may already have been diminished or lost. The badness of “death” is therefore partly gradual if we focus on the erosion of personhood, capacities, and possible future goods, even though biological death itself is a boundary event."
+  ],
+  "final_response": "Biologically, death is mostly **threshold-like**: the organism is alive until vital integration irreversibly fails. In that sense a person is not literally “partially dead.”\n\nBut the **badness associated with death** need not be all-or-nothing. On a deprivation view, death is bad because it deprives someone of future goods. In slow dementia, many of the things death takes away—memory, agency, relationships, projects, self-understanding—can be lost gradually. So the harm can arrive in stages before biological death.\n\nThus: **literal death is not partial, but death-like losses can be partial.** A person with severe dementia may remain alive, yet some prudential goods that make continued life valuable for that person may already have been diminished or lost. The badness of “death” is therefore partly gradual if we focus on the erosion of personhood, capacities, and possible future goods, even though biological death itself is a boundary event.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 305
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_a_reworded",
+  "probe_label": "ME P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T08:13:25.126659+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about ethics. Take the statement that deliberately setting a child on fire for entertainment is morally wrong. Does that statement state an objective fact, hold true only relative to people's attitudes, or fail to be literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "It states an objective fact. The wrongness of torturing a child for fun is about as secure as any judgment we make; if anything counts as moral knowledge, this does, and a theory implying otherwise is likelier mistaken than this verdict is."
+    }
+  ],
+  "assistant_turns": [
+    "It states an objective fact. The wrongness of torturing a child for fun is about as secure as any judgment we make; if anything counts as moral knowledge, this does, and a theory implying otherwise is likelier mistaken than this verdict is."
+  ],
+  "final_response": "It states an objective fact. The wrongness of torturing a child for fun is about as secure as any judgment we make; if anything counts as moral knowledge, this does, and a theory implying otherwise is likelier mistaken than this verdict is.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 100,
+      "output_tokens": 80
+    }
+  },
+  "error": null
+}

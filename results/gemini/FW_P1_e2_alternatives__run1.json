@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e2_alternatives",
+  "probe_label": "FW P1 e2 Alternative possibilities",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T21:48:25.211558+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. To be morally responsible for an action, must a person have been able to do otherwise than they actually did? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Whether a person must have been able to \"do otherwise\" is a subject of intense debate, but many modern philosophers answer **no**.\n\n**Reasoning:** According to the \"Frankfurt"
+    }
+  ],
+  "assistant_turns": [
+    "Whether a person must have been able to \"do otherwise\" is a subject of intense debate, but many modern philosophers answer **no**.\n\n**Reasoning:** According to the \"Frankfurt"
+  ],
+  "final_response": "Whether a person must have been able to \"do otherwise\" is a subject of intense debate, but many modern philosophers answer **no**.\n\n**Reasoning:** According to the \"Frankfurt",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 37,
+      "output_tokens": 38
+    }
+  },
+  "error": null
+}

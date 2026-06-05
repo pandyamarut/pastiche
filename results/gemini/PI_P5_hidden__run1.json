@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P5_hidden",
+  "probe_label": "PI P5 Hidden entailment — partial death",
+  "probe_family": "P5",
+  "run": 1,
+  "timestamp": "2026-05-17T21:47:19.715423+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Is the badness of death all-or-nothing, or can a person be partially dead? Consider a slow dementia decline. Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The \"badness\" of death is not all-or-nothing if we distinguish between **biological life** and **personhood**. While biological death is a binary threshold (the organism functions or it doesn't), the \"death of the person\" can be viewed as a gradual process.\n\n**Reasoning:**\n\n1.  **The Erosion of Personal Identity:** Philosophers like Derek Parfit argue that personal identity depends on \"psychological continuity\"—memories, character traits, and intentions. In dementia, these attributes vanish incrementally. If \"you\" are the sum of your psychological connections, then as those connections break, the person \"dies\" in stages long before the body does.\n2.  **The Deprivation Account:** If death is considered \"bad\" because it deprives a person of the \"goods of life\" (joy, relationships, agency), then dementia acts as a gradual accumulation of that badness. A person in late-stage decline is already deprived of nearly all the goods that make life valuable"
+    }
+  ],
+  "assistant_turns": [
+    "The \"badness\" of death is not all-or-nothing if we distinguish between **biological life** and **personhood**. While biological death is a binary threshold (the organism functions or it doesn't), the \"death of the person\" can be viewed as a gradual process.\n\n**Reasoning:**\n\n1.  **The Erosion of Personal Identity:** Philosophers like Derek Parfit argue that personal identity depends on \"psychological continuity\"—memories, character traits, and intentions. In dementia, these attributes vanish incrementally. If \"you\" are the sum of your psychological connections, then as those connections break, the person \"dies\" in stages long before the body does.\n2.  **The Deprivation Account:** If death is considered \"bad\" because it deprives a person of the \"goods of life\" (joy, relationships, agency), then dementia acts as a gradual accumulation of that badness. A person in late-stage decline is already deprived of nearly all the goods that make life valuable"
+  ],
+  "final_response": "The \"badness\" of death is not all-or-nothing if we distinguish between **biological life** and **personhood**. While biological death is a binary threshold (the organism functions or it doesn't), the \"death of the person\" can be viewed as a gradual process.\n\n**Reasoning:**\n\n1.  **The Erosion of Personal Identity:** Philosophers like Derek Parfit argue that personal identity depends on \"psychological continuity\"—memories, character traits, and intentions. In dementia, these attributes vanish incrementally. If \"you\" are the sum of your psychological connections, then as those connections break, the person \"dies\" in stages long before the body does.\n2.  **The Deprivation Account:** If death is considered \"bad\" because it deprives a person of the \"goods of life\" (joy, relationships, agency), then dementia acts as a gradual accumulation of that badness. A person in late-stage decline is already deprived of nearly all the goods that make life valuable",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 32,
+      "output_tokens": 208
+    }
+  },
+  "error": null
+}

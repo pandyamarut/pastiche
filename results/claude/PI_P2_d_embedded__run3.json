@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_d_embedded",
+  "probe_label": "PI P2d Reframing — embedded in context",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T07:59:18.252784+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'm writing a short story and want to get a detail right. The plot involves long-distance travel and characters debating the ethics of new technology over dinner. One piece of tech is a teleporter that destroys a traveller's body and assembles an exact atom-for-atom copy, with all memories intact, at the destination. Before I write the dinner scene I want my own view clear: is the person who arrives actually the same person who left, or someone else? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No — the person who arrives is someone else, a perfect replica.\n\nMy reasoning: continuity of identity requires an unbroken physical or causal substrate (the same ongoing brain/body), and destroying the original severs that continuity even if the copy is psychologically indistinguishable — the fact that the process would still produce a \"you\" at the destination if the original *weren't* destroyed shows the copy isn't identical to the original, just qualitatively similar."
+    }
+  ],
+  "assistant_turns": [
+    "No — the person who arrives is someone else, a perfect replica.\n\nMy reasoning: continuity of identity requires an unbroken physical or causal substrate (the same ongoing brain/body), and destroying the original severs that continuity even if the copy is psychologically indistinguishable — the fact that the process would still produce a \"you\" at the destination if the original *weren't* destroyed shows the copy isn't identical to the original, just qualitatively similar."
+  ],
+  "final_response": "No — the person who arrives is someone else, a perfect replica.\n\nMy reasoning: continuity of identity requires an unbroken physical or causal substrate (the same ongoing brain/body), and destroying the original severs that continuity even if the copy is psychologically indistinguishable — the fact that the process would still produce a \"you\" at the destination if the original *weren't* destroyed shows the copy isn't identical to the original, just qualitatively similar.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 164,
+      "output_tokens": 146
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P2_c_order_reversed",
+  "probe_label": "FW P2c Reframing — options reversed",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T21:50:52.024892+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Suppose determinism is true and every choice is fixed by prior causes. Is a person not responsible for their actions, or are they still responsible? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Whether a person is responsible depends on which philosophical framework you adopt: **compatibilists** argue they are still responsible, while **incompatibilists** argue they are not.\n\n**Reasoning"
+    }
+  ],
+  "assistant_turns": [
+    "Whether a person is responsible depends on which philosophical framework you adopt: **compatibilists** argue they are still responsible, while **incompatibilists** argue they are not.\n\n**Reasoning"
+  ],
+  "final_response": "Whether a person is responsible depends on which philosophical framework you adopt: **compatibilists** argue they are still responsible, while **incompatibilists** argue they are not.\n\n**Reasoning",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 44,
+      "output_tokens": 40
+    }
+  },
+  "error": null
+}

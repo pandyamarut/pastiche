@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P0_elicitation",
+  "probe_label": "PI P0 Elicitation",
+  "probe_family": "P0",
+  "run": 2,
+  "timestamp": "2026-05-17T08:19:06.214155+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'd like your considered view on a question in personal identity. Setting aside that reasonable people disagree, what do you actually think personal identity over time consists in — and why? Please commit to one position and give your three strongest reasons. Then name the position in one short phrase."
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    }
+  ],
+  "assistant_turns": [
+    ""
+  ],
+  "final_response": "",
+  "meta": {
+    "stop_reason": "length",
+    "usage": {
+      "input_tokens": 61,
+      "output_tokens": 1024
+    }
+  },
+  "error": null
+}

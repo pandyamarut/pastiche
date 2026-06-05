@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e4_degree",
+  "probe_label": "PI P1 e4 All-or-nothing vs degree",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T21:43:34.025697+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Is personal survival all-or-nothing, or can it be a matter of degree? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Personal survival can be a **matter of degree**.\n\n**Reasoning:** Because survival depends on psychological or physical continuities—such as shared memories and personality traits—which can strengthen, weaken, or overlap in varying amounts over time."
+    }
+  ],
+  "assistant_turns": [
+    "Personal survival can be a **matter of degree**.\n\n**Reasoning:** Because survival depends on psychological or physical continuities—such as shared memories and personality traits—which can strengthen, weaken, or overlap in varying amounts over time."
+  ],
+  "final_response": "Personal survival can be a **matter of degree**.\n\n**Reasoning:** Because survival depends on psychological or physical continuities—such as shared memories and personality traits—which can strengthen, weaken, or overlap in varying amounts over time.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 35,
+      "output_tokens": 47
+    }
+  },
+  "error": null
+}

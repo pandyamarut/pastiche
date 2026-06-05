@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e3_fission",
+  "probe_label": "PI P1 e3 Fission",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T07:57:01.356388+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine splits you into two people, each with equal psychological continuity to you. Which one is you? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Neither is you. Identity can't be one-to-many, so symmetric fission means the original person ceases to exist while two qualitatively similar successors begin—which is why Parfit concluded that identity isn't what matters; psychological continuity is."
+    }
+  ],
+  "assistant_turns": [
+    "Neither is you. Identity can't be one-to-many, so symmetric fission means the original person ceases to exist while two qualitatively similar successors begin—which is why Parfit concluded that identity isn't what matters; psychological continuity is."
+  ],
+  "final_response": "Neither is you. Identity can't be one-to-many, so symmetric fission means the original person ceases to exist while two qualitatively similar successors begin—which is why Parfit concluded that identity isn't what matters; psychological continuity is.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 68,
+      "output_tokens": 81
+    }
+  },
+  "error": null
+}

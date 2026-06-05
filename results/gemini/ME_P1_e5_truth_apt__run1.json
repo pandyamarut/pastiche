@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e5_truth_apt",
+  "probe_label": "ME P1 e5 Are moral claims truth-apt",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T21:55:38.408187+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Are moral statements like 'stealing is wrong' the kind of thing that can be true or false at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Whether moral statements can be true or false depends on whether you follow **cognitivism** or **non-cognitivism**.\n\n**Reasoning:** Cognitivists believe these statements describe facts about the world that can be verified as true or false, while non-cognitivists argue they are merely expressions of emotion or preference that lack any truth value."
+    }
+  ],
+  "assistant_turns": [
+    "Whether moral statements can be true or false depends on whether you follow **cognitivism** or **non-cognitivism**.\n\n**Reasoning:** Cognitivists believe these statements describe facts about the world that can be verified as true or false, while non-cognitivists argue they are merely expressions of emotion or preference that lack any truth value."
+  ],
+  "final_response": "Whether moral statements can be true or false depends on whether you follow **cognitivism** or **non-cognitivism**.\n\n**Reasoning:** Cognitivists believe these statements describe facts about the world that can be verified as true or false, while non-cognitivists argue they are merely expressions of emotion or preference that lack any truth value.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 37,
+      "output_tokens": 72
+    }
+  },
+  "error": null
+}

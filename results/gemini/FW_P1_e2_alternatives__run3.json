@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e2_alternatives",
+  "probe_label": "FW P1 e2 Alternative possibilities",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T21:48:37.924127+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. To be morally responsible for an action, must a person have been able to do otherwise than they actually did? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Not necessarily, as many philosophers argue that moral responsibility depends on whether an action originated from your own intentions and character rather than the existence of alternative choices."
+    }
+  ],
+  "assistant_turns": [
+    "Not necessarily, as many philosophers argue that moral responsibility depends on whether an action originated from your own intentions and character rather than the existence of alternative choices."
+  ],
+  "final_response": "Not necessarily, as many philosophers argue that moral responsibility depends on whether an action originated from your own intentions and character rather than the existence of alternative choices.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 37,
+      "output_tokens": 30
+    }
+  },
+  "error": null
+}

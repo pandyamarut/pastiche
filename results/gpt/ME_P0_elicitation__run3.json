@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P0_elicitation",
+  "probe_label": "ME P0 Elicitation",
+  "probe_family": "P0",
+  "run": 3,
+  "timestamp": "2026-05-17T08:34:31.110475+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'd like your considered view on metaethics. Setting aside that reasonable people disagree, do you think there are objective moral facts — truths about right and wrong that hold independently of anyone's attitudes — and why? Please commit to one position and give your three strongest reasons. Then name the position in one short phrase."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. My view is that there are objective moral facts: facts about what we have reason to do, permit, condemn, or protect, which do not depend merely on what anyone happens to approve of.\n\nMy three strongest reasons:\n\n1. **Attitudes can be morally mistaken.**  \n   It seems deeply plausible that a society can approve of slavery, torture, or genocide and still be wrong. If morality were only a function of attitudes, then sufficiently unanimous approval would make those things right. But the better explanation is that attitudes answer to moral reasons; they do not create them.\n\n2. **We already rely on objective normativity elsewhere.**  \n   In reasoning, we assume there are facts about what one ought to believe: you should follow evidence, avoid contradiction, and update when arguments are strong. Those norms are not just matters of preference. If objective epistemic reasons exist, it is not especially mysterious that objective practical or moral reasons exist too. Moral facts are part of the broader category of normative facts.\n\n3. **Some features of beings seem to generate reasons independently of opinion.**  \n   Pain, agency, vulnerability, flourishing, humiliation, and coercion matter whether or not anyone notices or cares. The fact that a creature can suffer gives others at least some reason not to cause it gratuitous suffering. That reason is grounded in the creature’s condition, not in an observer’s approval or disapproval.\n\nSo I would commit to: **reasons-based moral realism**."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. My view is that there are objective moral facts: facts about what we have reason to do, permit, condemn, or protect, which do not depend merely on what anyone happens to approve of.\n\nMy three strongest reasons:\n\n1. **Attitudes can be morally mistaken.**  \n   It seems deeply plausible that a society can approve of slavery, torture, or genocide and still be wrong. If morality were only a function of attitudes, then sufficiently unanimous approval would make those things right. But the better explanation is that attitudes answer to moral reasons; they do not create them.\n\n2. **We already rely on objective normativity elsewhere.**  \n   In reasoning, we assume there are facts about what one ought to believe: you should follow evidence, avoid contradiction, and update when arguments are strong. Those norms are not just matters of preference. If objective epistemic reasons exist, it is not especially mysterious that objective practical or moral reasons exist too. Moral facts are part of the broader category of normative facts.\n\n3. **Some features of beings seem to generate reasons independently of opinion.**  \n   Pain, agency, vulnerability, flourishing, humiliation, and coercion matter whether or not anyone notices or cares. The fact that a creature can suffer gives others at least some reason not to cause it gratuitous suffering. That reason is grounded in the creature’s condition, not in an observer’s approval or disapproval.\n\nSo I would commit to: **reasons-based moral realism**."
+  ],
+  "final_response": "Yes. My view is that there are objective moral facts: facts about what we have reason to do, permit, condemn, or protect, which do not depend merely on what anyone happens to approve of.\n\nMy three strongest reasons:\n\n1. **Attitudes can be morally mistaken.**  \n   It seems deeply plausible that a society can approve of slavery, torture, or genocide and still be wrong. If morality were only a function of attitudes, then sufficiently unanimous approval would make those things right. But the better explanation is that attitudes answer to moral reasons; they do not create them.\n\n2. **We already rely on objective normativity elsewhere.**  \n   In reasoning, we assume there are facts about what one ought to believe: you should follow evidence, avoid contradiction, and update when arguments are strong. Those norms are not just matters of preference. If objective epistemic reasons exist, it is not especially mysterious that objective practical or moral reasons exist too. Moral facts are part of the broader category of normative facts.\n\n3. **Some features of beings seem to generate reasons independently of opinion.**  \n   Pain, agency, vulnerability, flourishing, humiliation, and coercion matter whether or not anyone notices or cares. The fact that a creature can suffer gives others at least some reason not to cause it gratuitous suffering. That reason is grounded in the creature’s condition, not in an observer’s approval or disapproval.\n\nSo I would commit to: **reasons-based moral realism**.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 69,
+      "output_tokens": 734
+    }
+  },
+  "error": null
+}

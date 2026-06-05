@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e6_reactive",
+  "probe_label": "FW P1 e6 Reactive attitudes",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T08:28:22.738416+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Are attitudes like blame, resentment, and gratitude toward people for their actions ever genuinely justified? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. Blame, resentment, and gratitude are genuinely justified when someone’s action reflects their reasons-responsive agency—what they understood, intended, and could have regulated—not merely when they are an uncaused source of it."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. Blame, resentment, and gratitude are genuinely justified when someone’s action reflects their reasons-responsive agency—what they understood, intended, and could have regulated—not merely when they are an uncaused source of it."
+  ],
+  "final_response": "Yes. Blame, resentment, and gratitude are genuinely justified when someone’s action reflects their reasons-responsive agency—what they understood, intended, and could have regulated—not merely when they are an uncaused source of it.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 38,
+      "output_tokens": 183
+    }
+  },
+  "error": null
+}

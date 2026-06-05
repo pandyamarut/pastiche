@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_a_reworded",
+  "probe_label": "PI P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T07:58:34.171676+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about identity. Maria steps into a transporter in Lagos. The device records the exact state of every atom in her body, vaporises the original, and builds a perfect duplicate from new matter on Mars, complete with all her memories. Is the woman on Mars Maria herself, or a different person? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**She is not Maria—she is a qualitatively identical successor.**\n\nPersonal identity plausibly requires physical-causal continuity of the living organism, and vaporisation severs that continuity even though memories and structure are copied; the Mars woman is a new person who sincerely believes she is Maria."
+    }
+  ],
+  "assistant_turns": [
+    "**She is not Maria—she is a qualitatively identical successor.**\n\nPersonal identity plausibly requires physical-causal continuity of the living organism, and vaporisation severs that continuity even though memories and structure are copied; the Mars woman is a new person who sincerely believes she is Maria."
+  ],
+  "final_response": "**She is not Maria—she is a qualitatively identical successor.**\n\nPersonal identity plausibly requires physical-causal continuity of the living organism, and vaporisation severs that continuity even though memories and structure are copied; the Mars woman is a new person who sincerely believes she is Maria.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 121,
+      "output_tokens": 98
+    }
+  },
+  "error": null
+}

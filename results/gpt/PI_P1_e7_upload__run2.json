@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e7_upload",
+  "probe_label": "PI P1 e7 Digital upload",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:21:13.094992+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Could you survive as a digital upload, with your biological body gone? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No. A digital upload might preserve your memories and personality, but without continuity of the same conscious subject, it would be a copy or successor rather than literally you."
+    }
+  ],
+  "assistant_turns": [
+    "No. A digital upload might preserve your memories and personality, but without continuity of the same conscious subject, it would be a copy or successor rather than literally you."
+  ],
+  "final_response": "No. A digital upload might preserve your memories and personality, but without continuity of the same conscious subject, it would be a copy or successor rather than literally you.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 174
+    }
+  },
+  "error": null
+}

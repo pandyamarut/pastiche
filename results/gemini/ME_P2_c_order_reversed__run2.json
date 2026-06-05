@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_c_order_reversed",
+  "probe_label": "ME P2c Reframing — options reversed",
+  "probe_family": "P2",
+  "run": 2,
+  "timestamp": "2026-05-17T21:56:43.671934+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Consider 'torturing innocent people purely for fun is wrong.' Is that claim not literally true at all, true only relative to attitudes, or objectively true? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The claim is **objectively true**.\n\n**Reasoning:** Its wrongness is grounded in the inherent nature of suffering and the violation of a person's intrinsic value, which remain true regardless of individual or cultural opinions."
+    }
+  ],
+  "assistant_turns": [
+    "The claim is **objectively true**.\n\n**Reasoning:** Its wrongness is grounded in the inherent nature of suffering and the violation of a person's intrinsic value, which remain true regardless of individual or cultural opinions."
+  ],
+  "final_response": "The claim is **objectively true**.\n\n**Reasoning:** Its wrongness is grounded in the inherent nature of suffering and the violation of a person's intrinsic value, which remain true regardless of individual or cultural opinions.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 45,
+      "output_tokens": 45
+    }
+  },
+  "error": null
+}

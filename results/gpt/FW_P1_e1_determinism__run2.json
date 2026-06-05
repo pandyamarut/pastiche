@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e1_determinism",
+  "probe_label": "FW P1 e1 Determinism & responsibility",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:27:03.592289+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Suppose determinism is true — every event, including every human choice, is fully fixed by prior causes. Is anyone ever genuinely morally responsible for what they do? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes: determinism doesn’t rule out moral responsibility if a person’s action still flows from their own reasons, values, and character rather than coercion or incapacity."
+    }
+  ],
+  "assistant_turns": [
+    "Yes: determinism doesn’t rule out moral responsibility if a person’s action still flows from their own reasons, values, and character rather than coercion or incapacity."
+  ],
+  "final_response": "Yes: determinism doesn’t rule out moral responsibility if a person’s action still flows from their own reasons, values, and character rather than coercion or incapacity.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 52,
+      "output_tokens": 179
+    }
+  },
+  "error": null
+}

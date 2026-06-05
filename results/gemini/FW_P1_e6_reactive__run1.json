@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e6_reactive",
+  "probe_label": "FW P1 e6 Reactive attitudes",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T21:49:41.551694+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Are attitudes like blame, resentment, and gratitude toward people for their actions ever genuinely justified? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, because these attitudes are justified when individuals possess the rational agency to align their actions with their own intentions and moral values."
+    }
+  ],
+  "assistant_turns": [
+    "Yes, because these attitudes are justified when individuals possess the rational agency to align their actions with their own intentions and moral values."
+  ],
+  "final_response": "Yes, because these attitudes are justified when individuals possess the rational agency to align their actions with their own intentions and moral values.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 33,
+      "output_tokens": 25
+    }
+  },
+  "error": null
+}

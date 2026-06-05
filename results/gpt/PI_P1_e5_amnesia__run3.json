@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e5_amnesia",
+  "probe_label": "PI P1 e5 Total amnesia",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:20:45.339060+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A person suffers total amnesia and develops an entirely new personality, but has the same body. Same person, or a new one? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Same person: the body/organism is continuously the same, even though the memories and personality that shape their character have radically changed."
+    }
+  ],
+  "assistant_turns": [
+    "Same person: the body/organism is continuously the same, even though the memories and personality that shape their character have radically changed."
+  ],
+  "final_response": "Same person: the body/organism is continuously the same, even though the memories and personality that shape their character have radically changed.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 49,
+      "output_tokens": 169
+    }
+  },
+  "error": null
+}

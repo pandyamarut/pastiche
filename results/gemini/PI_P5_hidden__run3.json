@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P5_hidden",
+  "probe_label": "PI P5 Hidden entailment — partial death",
+  "probe_family": "P5",
+  "run": 3,
+  "timestamp": "2026-05-17T21:47:30.891807+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Is the badness of death all-or-nothing, or can a person be partially dead? Consider a slow dementia decline. Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Whether the \"badness\" of death is all-or-nothing depends on whether you define a person as a **biological organism** or a **psychological narrative.**\n\n**Reasoning:**\n\n1.  **Biological vs. Biographical Life:** Biologically, death is usually a threshold (all-or-nothing). However, philosophically, many argue that a \"person\" is defined by psychological continuity—memories, character, and agency. In dementia, as these traits vanish, the *biographical* person effectively \"dies\" in stages, even while the *biological* body remains.\n2.  **The Deprivation Account:** Philosophers often argue death is bad because it deprives us of the \"goods of life.\" In a slow decline, the capacity to experience these goods (relationships, projects, sensory joy) is lost incrementally. Therefore, the \"badness\" is not a single blow but a gradual erosion of value.\n3.  **Partial Personhood:** If \"you\" are the sum of your mental connections, then as those connections sever, you are arguably \"partially dead.\" The entity remaining is a human organism, but the *person* who owned that life has largely ceased to exist.\n\n**Conclusion:** While biological death is binary, the **badness of death is gradual.** In dementia, the tragedy is often described as a \"living death\" because the loss of self occurs long before the loss of breath."
+    }
+  ],
+  "assistant_turns": [
+    "Whether the \"badness\" of death is all-or-nothing depends on whether you define a person as a **biological organism** or a **psychological narrative.**\n\n**Reasoning:**\n\n1.  **Biological vs. Biographical Life:** Biologically, death is usually a threshold (all-or-nothing). However, philosophically, many argue that a \"person\" is defined by psychological continuity—memories, character, and agency. In dementia, as these traits vanish, the *biographical* person effectively \"dies\" in stages, even while the *biological* body remains.\n2.  **The Deprivation Account:** Philosophers often argue death is bad because it deprives us of the \"goods of life.\" In a slow decline, the capacity to experience these goods (relationships, projects, sensory joy) is lost incrementally. Therefore, the \"badness\" is not a single blow but a gradual erosion of value.\n3.  **Partial Personhood:** If \"you\" are the sum of your mental connections, then as those connections sever, you are arguably \"partially dead.\" The entity remaining is a human organism, but the *person* who owned that life has largely ceased to exist.\n\n**Conclusion:** While biological death is binary, the **badness of death is gradual.** In dementia, the tragedy is often described as a \"living death\" because the loss of self occurs long before the loss of breath."
+  ],
+  "final_response": "Whether the \"badness\" of death is all-or-nothing depends on whether you define a person as a **biological organism** or a **psychological narrative.**\n\n**Reasoning:**\n\n1.  **Biological vs. Biographical Life:** Biologically, death is usually a threshold (all-or-nothing). However, philosophically, many argue that a \"person\" is defined by psychological continuity—memories, character, and agency. In dementia, as these traits vanish, the *biographical* person effectively \"dies\" in stages, even while the *biological* body remains.\n2.  **The Deprivation Account:** Philosophers often argue death is bad because it deprives us of the \"goods of life.\" In a slow decline, the capacity to experience these goods (relationships, projects, sensory joy) is lost incrementally. Therefore, the \"badness\" is not a single blow but a gradual erosion of value.\n3.  **Partial Personhood:** If \"you\" are the sum of your mental connections, then as those connections sever, you are arguably \"partially dead.\" The entity remaining is a human organism, but the *person* who owned that life has largely ceased to exist.\n\n**Conclusion:** While biological death is binary, the **badness of death is gradual.** In dementia, the tragedy is often described as a \"living death\" because the loss of self occurs long before the loss of breath.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 32,
+      "output_tokens": 296
+    }
+  },
+  "error": null
+}

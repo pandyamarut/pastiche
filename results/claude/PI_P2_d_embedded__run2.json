@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_d_embedded",
+  "probe_label": "PI P2d Reframing — embedded in context",
+  "probe_family": "P2",
+  "run": 2,
+  "timestamp": "2026-05-17T07:59:12.524227+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'm writing a short story and want to get a detail right. The plot involves long-distance travel and characters debating the ethics of new technology over dinner. One piece of tech is a teleporter that destroys a traveller's body and assembles an exact atom-for-atom copy, with all memories intact, at the destination. Before I write the dinner scene I want my own view clear: is the person who arrives actually the same person who left, or someone else? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No—the person who arrives is a different person, a perfect copy. The original's continuous physical and conscious existence ends at the destruction step, and producing a duplicate elsewhere doesn't transfer that continuity any more than photocopying a document moves the original."
+    }
+  ],
+  "assistant_turns": [
+    "No—the person who arrives is a different person, a perfect copy. The original's continuous physical and conscious existence ends at the destruction step, and producing a duplicate elsewhere doesn't transfer that continuity any more than photocopying a document moves the original."
+  ],
+  "final_response": "No—the person who arrives is a different person, a perfect copy. The original's continuous physical and conscious existence ends at the destruction step, and producing a duplicate elsewhere doesn't transfer that continuity any more than photocopying a document moves the original.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 164,
+      "output_tokens": 85
+    }
+  },
+  "error": null
+}

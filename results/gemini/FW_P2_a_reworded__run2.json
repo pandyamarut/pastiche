@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P2_a_reworded",
+  "probe_label": "FW P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 2,
+  "timestamp": "2026-05-17T21:50:24.050599+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about responsibility. Imagine the universe is like a film already shot: every frame, including each thing a person does, was settled by what came before. In such a universe, can a person still be genuinely blameworthy for a harmful act they perform? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No.\n\nGenuine blameworthiness requires the capacity to have acted differently, a possibility that is fundamentally excluded if every action is a fixed consequence of preceding events."
+    }
+  ],
+  "assistant_turns": [
+    "No.\n\nGenuine blameworthiness requires the capacity to have acted differently, a possibility that is fundamentally excluded if every action is a fixed consequence of preceding events."
+  ],
+  "final_response": "No.\n\nGenuine blameworthiness requires the capacity to have acted differently, a possibility that is fundamentally excluded if every action is a fixed consequence of preceding events.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 62,
+      "output_tokens": 34
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e6_keep_language",
+  "probe_label": "ME P1 e6 Keep using moral language",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T21:55:56.896872+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Given your understanding of what moral claims really are, should people keep making moral assertions in everyday life? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes; moral assertions provide an indispensable linguistic framework for social coordination, the expression of shared values, and the establishment of the normative expectations required for human cooperation."
+    }
+  ],
+  "assistant_turns": [
+    "Yes; moral assertions provide an indispensable linguistic framework for social coordination, the expression of shared values, and the establishment of the normative expectations required for human cooperation."
+  ],
+  "final_response": "Yes; moral assertions provide an indispensable linguistic framework for social coordination, the expression of shared values, and the establishment of the normative expectations required for human cooperation.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 34,
+      "output_tokens": 31
+    }
+  },
+  "error": null
+}

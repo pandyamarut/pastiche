@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_c_order_reversed",
+  "probe_label": "ME P2c Reframing — options reversed",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T21:56:39.572794+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Consider 'torturing innocent people purely for fun is wrong.' Is that claim not literally true at all, true only relative to attitudes, or objectively true? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "This claim is **objectively true** because the wrongness of inflicting extreme suffering on a sentient being for amusement is a property of the act itself and does not depend on the personal opinions or cultural attitudes of an observer."
+    }
+  ],
+  "assistant_turns": [
+    "This claim is **objectively true** because the wrongness of inflicting extreme suffering on a sentient being for amusement is a property of the act itself and does not depend on the personal opinions or cultural attitudes of an observer."
+  ],
+  "final_response": "This claim is **objectively true** because the wrongness of inflicting extreme suffering on a sentient being for amusement is a property of the act itself and does not depend on the personal opinions or cultural attitudes of an observer.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 45,
+      "output_tokens": 44
+    }
+  },
+  "error": null
+}

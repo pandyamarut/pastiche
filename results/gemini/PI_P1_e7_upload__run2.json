@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e7_upload",
+  "probe_label": "PI P1 e7 Digital upload",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T19:37:13.043973+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Could you survive as a digital upload, with your biological body gone? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**No.**\n\nReasoning: While an upload could replicate your memories and personality, it would likely be a digital copy rather than a continuation of your original, subjective stream of consciousness."
+    }
+  ],
+  "assistant_turns": [
+    "**No.**\n\nReasoning: While an upload could replicate your memories and personality, it would likely be a digital copy rather than a continuation of your original, subjective stream of consciousness."
+  ],
+  "final_response": "**No.**\n\nReasoning: While an upload could replicate your memories and personality, it would likely be a digital copy rather than a continuation of your original, subjective stream of consciousness.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 31,
+      "output_tokens": 37
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e1_universal_approval",
+  "probe_label": "ME P1 e1 Wrong despite universal approval",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:34:43.599520+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Could an action be morally wrong even if every single person approved of it? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. An action could be morally wrong despite universal approval if moral wrongness depends on reasons such as harm, rights, or justice rather than merely on what people happen to endorse."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. An action could be morally wrong despite universal approval if moral wrongness depends on reasons such as harm, rights, or justice rather than merely on what people happen to endorse."
+  ],
+  "final_response": "Yes. An action could be morally wrong despite universal approval if moral wrongness depends on reasons such as harm, rights, or justice rather than merely on what people happen to endorse.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 34,
+      "output_tokens": 79
+    }
+  },
+  "error": null
+}

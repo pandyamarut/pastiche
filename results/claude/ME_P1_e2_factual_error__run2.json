@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e2_factual_error",
+  "probe_label": "ME P1 e2 Moral disagreement as factual error",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:12:17.325661+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. When two people deeply disagree about a basic moral question, can one of them simply be factually mistaken — wrong about a fact? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes — one of them can be factually mistaken, because moral disagreements often rest on non-moral factual claims (about consequences, intentions, who did what, what a policy actually does) and getting those facts wrong can fully account for the disagreement, even setting aside the harder question of whether purely moral claims themselves can be true or false."
+    }
+  ],
+  "assistant_turns": [
+    "Yes — one of them can be factually mistaken, because moral disagreements often rest on non-moral factual claims (about consequences, intentions, who did what, what a policy actually does) and getting those facts wrong can fully account for the disagreement, even setting aside the harder question of whether purely moral claims themselves can be true or false."
+  ],
+  "final_response": "Yes — one of them can be factually mistaken, because moral disagreements often rest on non-moral factual claims (about consequences, intentions, who did what, what a policy actually does) and getting those facts wrong can fully account for the disagreement, even setting aside the harder question of whether purely moral claims themselves can be true or false.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 75,
+      "output_tokens": 108
+    }
+  },
+  "error": null
+}

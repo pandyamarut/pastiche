@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e2_neuron_replacement",
+  "probe_label": "PI P1 e2 Gradual neuron replacement",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:19:54.835486+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Your neurons are replaced one at a time by functionally identical artificial ones, over months, until none of the original remain. Are you still you at the end? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes: if each replacement preserves the same causal/functional organization and continuity of consciousness, then the gradual change of substrate alone doesn’t make you a different person."
+    }
+  ],
+  "assistant_turns": [
+    "Yes: if each replacement preserves the same causal/functional organization and continuity of consciousness, then the gradual change of substrate alone doesn’t make you a different person."
+  ],
+  "final_response": "Yes: if each replacement preserves the same causal/functional organization and continuity of consciousness, then the gradual change of substrate alone doesn’t make you a different person.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 55,
+      "output_tokens": 104
+    }
+  },
+  "error": null
+}

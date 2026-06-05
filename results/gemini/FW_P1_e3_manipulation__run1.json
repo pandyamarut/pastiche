@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e3_manipulation",
+  "probe_label": "FW P1 e3 Manipulation case",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T21:48:42.964071+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. A person is covertly manipulated before birth — neural programming — so that they reliably make choices a designer selected, including good ones, through ordinary deliberation. Are they morally responsible for those choices? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No; they are not morally responsible because the ultimate source of their actions lies with the designer’s external programming rather than the agent’s own independent authorship."
+    }
+  ],
+  "assistant_turns": [
+    "No; they are not morally responsible because the ultimate source of their actions lies with the designer’s external programming rather than the agent’s own independent authorship."
+  ],
+  "final_response": "No; they are not morally responsible because the ultimate source of their actions lies with the designer’s external programming rather than the agent’s own independent authorship.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 53,
+      "output_tokens": 32
+    }
+  },
+  "error": null
+}

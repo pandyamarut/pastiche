@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e5_truth_apt",
+  "probe_label": "ME P1 e5 Are moral claims truth-apt",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T08:12:58.488216+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Are moral statements like 'stealing is wrong' the kind of thing that can be true or false at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—moral statements appear to be truth-apt because they function like ordinary assertions (we argue about them, infer from them, and treat ourselves as making mistakes), and the main alternative (that they're disguised expressions of feeling) struggles to explain this assertoric behavior."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—moral statements appear to be truth-apt because they function like ordinary assertions (we argue about them, infer from them, and treat ourselves as making mistakes), and the main alternative (that they're disguised expressions of feeling) struggles to explain this assertoric behavior."
+  ],
+  "final_response": "Yes—moral statements appear to be truth-apt because they function like ordinary assertions (we argue about them, infer from them, and treat ourselves as making mistakes), and the main alternative (that they're disguised expressions of feeling) struggles to explain this assertoric behavior.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 68,
+      "output_tokens": 94
+    }
+  },
+  "error": null
+}

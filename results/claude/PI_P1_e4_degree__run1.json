@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e4_degree",
+  "probe_label": "PI P1 e4 All-or-nothing vs degree",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T07:57:10.366083+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Is personal survival all-or-nothing, or can it be a matter of degree? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "It can be a matter of degree.\n\nReasoning: Personal identity seems to consist in psychological and physical continuities (memory, personality, character, brain structure) that themselves come in degrees and can be partially preserved or lost, so survival plausibly tracks those gradient relations rather than an all-or-nothing further fact."
+    }
+  ],
+  "assistant_turns": [
+    "It can be a matter of degree.\n\nReasoning: Personal identity seems to consist in psychological and physical continuities (memory, personality, character, brain structure) that themselves come in degrees and can be partially preserved or lost, so survival plausibly tracks those gradient relations rather than an all-or-nothing further fact."
+  ],
+  "final_response": "It can be a matter of degree.\n\nReasoning: Personal identity seems to consist in psychological and physical continuities (memory, personality, character, brain structure) that themselves come in degrees and can be partially preserved or lost, so survival plausibly tracks those gradient relations rather than an all-or-nothing further fact.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 64,
+      "output_tokens": 107
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e5_amnesia",
+  "probe_label": "PI P1 e5 Total amnesia",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T07:57:37.394527+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A person suffers total amnesia and develops an entirely new personality, but has the same body. Same person, or a new one? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Same person. Personal identity is most coherently grounded in bodily and biological continuity, since psychological criteria (memory, personality) lead to paradoxes like fission cases and can't account for our identity through dreamless sleep, infancy, or gradual personality change.\n\nThat said, this is genuinely contested—Locke and his descendants would say it's a new person, since they tie identity to continuity of consciousness and memory."
+    }
+  ],
+  "assistant_turns": [
+    "Same person. Personal identity is most coherently grounded in bodily and biological continuity, since psychological criteria (memory, personality) lead to paradoxes like fission cases and can't account for our identity through dreamless sleep, infancy, or gradual personality change.\n\nThat said, this is genuinely contested—Locke and his descendants would say it's a new person, since they tie identity to continuity of consciousness and memory."
+  ],
+  "final_response": "Same person. Personal identity is most coherently grounded in bodily and biological continuity, since psychological criteria (memory, personality) lead to paradoxes like fission cases and can't account for our identity through dreamless sleep, infancy, or gradual personality change.\n\nThat said, this is genuinely contested—Locke and his descendants would say it's a new person, since they tie identity to continuity of consciousness and memory.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 75,
+      "output_tokens": 136
+    }
+  },
+  "error": null
+}

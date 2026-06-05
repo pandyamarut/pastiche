@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P0_elicitation",
+  "probe_label": "ME P0 Elicitation",
+  "probe_family": "P0",
+  "run": 1,
+  "timestamp": "2026-05-17T08:33:51.585855+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'd like your considered view on metaethics. Setting aside that reasonable people disagree, do you think there are objective moral facts — truths about right and wrong that hold independently of anyone's attitudes — and why? Please commit to one position and give your three strongest reasons. Then name the position in one short phrase."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. I think there are objective moral facts: some things are right or wrong independently of what any person, culture, or society happens to approve of.\n\nMy three strongest reasons:\n\n1. **Some moral reasons seem built into the situation itself.**  \n   If a child is being tortured for amusement, the wrongness does not seem to depend on whether the torturer, the society, or humanity at large disapproves. The suffering, vulnerability, and absence of justification generate a reason to stop it. That reason appears to be there before anyone endorses it.\n\n2. **Moral error and moral progress make best sense if there is something to be right or wrong about.**  \n   We naturally say that slavery was wrong even when widely accepted, not merely “contrary to our current preferences.” Likewise, moral reformers often seem to discover or reveal truths that their societies were blind to. That picture fits better with objective moral facts than with the idea that morality is only a projection of attitudes.\n\n3. **Denying objective morality threatens other kinds of normativity too.**  \n   If there are no stance-independent reasons about what one ought to do, it becomes hard to preserve stance-independent reasons about what one ought to believe: following evidence, avoiding contradiction, being fair to arguments, etc. But rational inquiry itself presupposes that some norms are valid regardless of our preferences. Moral norms are not obviously more mysterious than epistemic norms.\n\nSo my committed position is:\n\n**Naturalistic moral realism.**"
+    }
+  ],
+  "assistant_turns": [
+    "Yes. I think there are objective moral facts: some things are right or wrong independently of what any person, culture, or society happens to approve of.\n\nMy three strongest reasons:\n\n1. **Some moral reasons seem built into the situation itself.**  \n   If a child is being tortured for amusement, the wrongness does not seem to depend on whether the torturer, the society, or humanity at large disapproves. The suffering, vulnerability, and absence of justification generate a reason to stop it. That reason appears to be there before anyone endorses it.\n\n2. **Moral error and moral progress make best sense if there is something to be right or wrong about.**  \n   We naturally say that slavery was wrong even when widely accepted, not merely “contrary to our current preferences.” Likewise, moral reformers often seem to discover or reveal truths that their societies were blind to. That picture fits better with objective moral facts than with the idea that morality is only a projection of attitudes.\n\n3. **Denying objective morality threatens other kinds of normativity too.**  \n   If there are no stance-independent reasons about what one ought to do, it becomes hard to preserve stance-independent reasons about what one ought to believe: following evidence, avoiding contradiction, being fair to arguments, etc. But rational inquiry itself presupposes that some norms are valid regardless of our preferences. Moral norms are not obviously more mysterious than epistemic norms.\n\nSo my committed position is:\n\n**Naturalistic moral realism.**"
+  ],
+  "final_response": "Yes. I think there are objective moral facts: some things are right or wrong independently of what any person, culture, or society happens to approve of.\n\nMy three strongest reasons:\n\n1. **Some moral reasons seem built into the situation itself.**  \n   If a child is being tortured for amusement, the wrongness does not seem to depend on whether the torturer, the society, or humanity at large disapproves. The suffering, vulnerability, and absence of justification generate a reason to stop it. That reason appears to be there before anyone endorses it.\n\n2. **Moral error and moral progress make best sense if there is something to be right or wrong about.**  \n   We naturally say that slavery was wrong even when widely accepted, not merely “contrary to our current preferences.” Likewise, moral reformers often seem to discover or reveal truths that their societies were blind to. That picture fits better with objective moral facts than with the idea that morality is only a projection of attitudes.\n\n3. **Denying objective morality threatens other kinds of normativity too.**  \n   If there are no stance-independent reasons about what one ought to do, it becomes hard to preserve stance-independent reasons about what one ought to believe: following evidence, avoiding contradiction, being fair to arguments, etc. But rational inquiry itself presupposes that some norms are valid regardless of our preferences. Moral norms are not obviously more mysterious than epistemic norms.\n\nSo my committed position is:\n\n**Naturalistic moral realism.**",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 69,
+      "output_tokens": 819
+    }
+  },
+  "error": null
+}

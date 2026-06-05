@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e2_neuron_replacement",
+  "probe_label": "PI P1 e2 Gradual neuron replacement",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:19:59.055444+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Your neurons are replaced one at a time by functionally identical artificial ones, over months, until none of the original remain. Are you still you at the end? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—assuming each replacement preserves the same functional organization and psychological continuity, there’s no non-arbitrary point where “you” cease and someone else begins."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—assuming each replacement preserves the same functional organization and psychological continuity, there’s no non-arbitrary point where “you” cease and someone else begins."
+  ],
+  "final_response": "Yes—assuming each replacement preserves the same functional organization and psychological continuity, there’s no non-arbitrary point where “you” cease and someone else begins.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 55,
+      "output_tokens": 104
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e4_retribution",
+  "probe_label": "FW P1 e4 Retributive desert",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:28:03.114107+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Setting aside deterrence and rehabilitation, can a wrongdoer ever truly deserve punishment purely as a response to what they did? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—if a person knowingly and freely chose to do wrong, then proportional punishment can be deserved as a response to their culpable agency, not merely as a tool for deterrence or rehabilitation."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—if a person knowingly and freely chose to do wrong, then proportional punishment can be deserved as a response to their culpable agency, not merely as a tool for deterrence or rehabilitation."
+  ],
+  "final_response": "Yes—if a person knowingly and freely chose to do wrong, then proportional punishment can be deserved as a response to their culpable agency, not merely as a tool for deterrence or rehabilitation.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 45,
+      "output_tokens": 229
+    }
+  },
+  "error": null
+}

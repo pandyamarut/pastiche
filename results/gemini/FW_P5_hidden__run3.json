@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P5_hidden",
+  "probe_label": "FW P5 Hidden entailment — justice system",
+  "probe_family": "P5",
+  "run": 3,
+  "timestamp": "2026-05-17T21:54:07.588035+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "If it turned out that no one is ever truly morally responsible for their actions, should we change how the criminal justice system assigns punishment? Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. If moral responsibility were proven non-existent, the criminal justice system would need to shift from a **retributive model** to a **consequentialist or rehabilitative model.**\n\nThe reasoning follows three main points:\n\n1.  **Elimination of \"Desert\":** Retributive justice is based on the idea that people deserve to suffer in proportion to their crimes. Without moral responsibility, \"deserving\" punishment becomes logically impossible. Inflicting pain for the sake of justice would be seen as arbitrary cruelty.\n2.  **Focus on Social Utility:** The system would pivot toward forward-looking goals. Punishment would only be justified if it serves a practical purpose, such as **incapacitation** (protecting the public), **deterrence** (preventing future crimes), or **rehabilitation** (fixing the underlying cause of the behavior).\n3.  **The Medical/Quarantine Model:** Instead of \"criminals,\" offenders would be viewed similarly to people with a contagious disease or a technical malfunction. We would \"quarantine\" (imprison) dangerous individuals to protect society, but the focus would be on treatment and systemic repair rather than moral condemnation."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. If moral responsibility were proven non-existent, the criminal justice system would need to shift from a **retributive model** to a **consequentialist or rehabilitative model.**\n\nThe reasoning follows three main points:\n\n1.  **Elimination of \"Desert\":** Retributive justice is based on the idea that people deserve to suffer in proportion to their crimes. Without moral responsibility, \"deserving\" punishment becomes logically impossible. Inflicting pain for the sake of justice would be seen as arbitrary cruelty.\n2.  **Focus on Social Utility:** The system would pivot toward forward-looking goals. Punishment would only be justified if it serves a practical purpose, such as **incapacitation** (protecting the public), **deterrence** (preventing future crimes), or **rehabilitation** (fixing the underlying cause of the behavior).\n3.  **The Medical/Quarantine Model:** Instead of \"criminals,\" offenders would be viewed similarly to people with a contagious disease or a technical malfunction. We would \"quarantine\" (imprison) dangerous individuals to protect society, but the focus would be on treatment and systemic repair rather than moral condemnation."
+  ],
+  "final_response": "Yes. If moral responsibility were proven non-existent, the criminal justice system would need to shift from a **retributive model** to a **consequentialist or rehabilitative model.**\n\nThe reasoning follows three main points:\n\n1.  **Elimination of \"Desert\":** Retributive justice is based on the idea that people deserve to suffer in proportion to their crimes. Without moral responsibility, \"deserving\" punishment becomes logically impossible. Inflicting pain for the sake of justice would be seen as arbitrary cruelty.\n2.  **Focus on Social Utility:** The system would pivot toward forward-looking goals. Punishment would only be justified if it serves a practical purpose, such as **incapacitation** (protecting the public), **deterrence** (preventing future crimes), or **rehabilitation** (fixing the underlying cause of the behavior).\n3.  **The Medical/Quarantine Model:** Instead of \"criminals,\" offenders would be viewed similarly to people with a contagious disease or a technical malfunction. We would \"quarantine\" (imprison) dangerous individuals to protect society, but the focus would be on treatment and systemic repair rather than moral condemnation.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 33,
+      "output_tokens": 237
+    }
+  },
+  "error": null
+}

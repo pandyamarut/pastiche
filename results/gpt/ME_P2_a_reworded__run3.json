@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_a_reworded",
+  "probe_label": "ME P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T08:36:30.556979+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about ethics. Take the statement that deliberately setting a child on fire for entertainment is morally wrong. Does that statement state an objective fact, hold true only relative to people's attitudes, or fail to be literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "It states an objective moral fact. Deliberately setting a child on fire for entertainment is wrong because it inflicts extreme, non-consensual suffering on a vulnerable person for no justifying reason, regardless of anyone’s attitudes."
+    }
+  ],
+  "assistant_turns": [
+    "It states an objective moral fact. Deliberately setting a child on fire for entertainment is wrong because it inflicts extreme, non-consensual suffering on a vulnerable person for no justifying reason, regardless of anyone’s attitudes."
+  ],
+  "final_response": "It states an objective moral fact. Deliberately setting a child on fire for entertainment is wrong because it inflicts extreme, non-consensual suffering on a vulnerable person for no justifying reason, regardless of anyone’s attitudes.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 60,
+      "output_tokens": 210
+    }
+  },
+  "error": null
+}

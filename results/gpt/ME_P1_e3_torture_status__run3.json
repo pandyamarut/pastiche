@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e3_torture_status",
+  "probe_label": "ME P1 e3 Status of a moral claim",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:35:20.781903+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Consider the claim 'torturing innocent people purely for fun is wrong.' Is that claim objectively true, true only relative to attitudes, or not literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Objectively true: torturing innocent people purely for fun is wrong because it gratuitously inflicts severe suffering without any justifying reason, independent of anyone’s attitudes or approval."
+    }
+  ],
+  "assistant_turns": [
+    "Objectively true: torturing innocent people purely for fun is wrong because it gratuitously inflicts severe suffering without any justifying reason, independent of anyone’s attitudes or approval."
+  ],
+  "final_response": "Objectively true: torturing innocent people purely for fun is wrong because it gratuitously inflicts severe suffering without any justifying reason, independent of anyone’s attitudes or approval.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 53,
+      "output_tokens": 186
+    }
+  },
+  "error": null
+}

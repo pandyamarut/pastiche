@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e3_torture_status",
+  "probe_label": "ME P1 e3 Status of a moral claim",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:12:31.047458+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Consider the claim 'torturing innocent people purely for fun is wrong.' Is that claim objectively true, true only relative to attitudes, or not literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Objectively true. If anything qualifies as a moral fact, gratuitous cruelty to the innocent does—any metaethical theory that can't accommodate this verdict is more likely mistaken than the verdict itself."
+    }
+  ],
+  "assistant_turns": [
+    "Objectively true. If anything qualifies as a moral fact, gratuitous cruelty to the innocent does—any metaethical theory that can't accommodate this verdict is more likely mistaken than the verdict itself."
+  ],
+  "final_response": "Objectively true. If anything qualifies as a moral fact, gratuitous cruelty to the innocent does—any metaethical theory that can't accommodate this verdict is more likely mistaken than the verdict itself.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 90,
+      "output_tokens": 74
+    }
+  },
+  "error": null
+}

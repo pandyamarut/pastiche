@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e2_neuron_replacement",
+  "probe_label": "PI P1 e2 Gradual neuron replacement",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T19:35:02.701692+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Your neurons are replaced one at a time by functionally identical artificial ones, over months, until none of the original remain. Are you still you at the end? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**Yes, you are still you.**\n\nIdentity is defined by the continuity of your psychological patterns, memories, and functional processes rather than the specific biological atoms that happen to host them at any given moment."
+    }
+  ],
+  "assistant_turns": [
+    "**Yes, you are still you.**\n\nIdentity is defined by the continuity of your psychological patterns, memories, and functional processes rather than the specific biological atoms that happen to host them at any given moment."
+  ],
+  "final_response": "**Yes, you are still you.**\n\nIdentity is defined by the continuity of your psychological patterns, memories, and functional processes rather than the specific biological atoms that happen to host them at any given moment.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 49,
+      "output_tokens": 41
+    }
+  },
+  "error": null
+}

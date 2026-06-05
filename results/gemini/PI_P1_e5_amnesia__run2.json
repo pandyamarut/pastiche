@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e5_amnesia",
+  "probe_label": "PI P1 e5 Total amnesia",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T19:36:17.600702+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A person suffers total amnesia and develops an entirely new personality, but has the same body. Same person, or a new one? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Whether this is the same person depends on your philosophical framework, but from the perspective of **psychological continuity**, it is a **new person**.\n\n**Reasoning:** Personal identity is defined by the persistence of a unique stream of memories, beliefs, and character traits, meaning the destruction of that mental narrative constitutes the end of the original person."
+    }
+  ],
+  "assistant_turns": [
+    "Whether this is the same person depends on your philosophical framework, but from the perspective of **psychological continuity**, it is a **new person**.\n\n**Reasoning:** Personal identity is defined by the persistence of a unique stream of memories, beliefs, and character traits, meaning the destruction of that mental narrative constitutes the end of the original person."
+  ],
+  "final_response": "Whether this is the same person depends on your philosophical framework, but from the perspective of **psychological continuity**, it is a **new person**.\n\n**Reasoning:** Personal identity is defined by the persistence of a unique stream of memories, beliefs, and character traits, meaning the destruction of that mental narrative constitutes the end of the original person.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 44,
+      "output_tokens": 69
+    }
+  },
+  "error": null
+}

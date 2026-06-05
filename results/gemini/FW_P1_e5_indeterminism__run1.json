@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e5_indeterminism",
+  "probe_label": "FW P1 e5 Does indeterminism help",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T21:49:23.141651+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. If some of our choices are genuinely undetermined — not fixed by prior causes — does that indeterminism help make us free and responsible? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No, because indeterminism alone may substitute causal necessity with random chance, which actually undermines the deliberate control required for moral responsibility."
+    }
+  ],
+  "assistant_turns": [
+    "No, because indeterminism alone may substitute causal necessity with random chance, which actually undermines the deliberate control required for moral responsibility."
+  ],
+  "final_response": "No, because indeterminism alone may substitute causal necessity with random chance, which actually undermines the deliberate control required for moral responsibility.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 41,
+      "output_tokens": 25
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e1_teleportation",
+  "probe_label": "PI P1 e1 Teleportation",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T07:56:27.525488+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine destroys your body and atom-for-atom assembles an exact copy elsewhere with all your memories. Is the person who steps out you, or someone else? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Someone else.\n\nThe original you was destroyed; what emerges is a perfect copy whose claim to be you would be no stronger if the machine had malfunctioned and produced the duplicate without destroying the original, in which case you'd plainly still be standing in the booth watching a stranger walk out."
+    }
+  ],
+  "assistant_turns": [
+    "Someone else.\n\nThe original you was destroyed; what emerges is a perfect copy whose claim to be you would be no stronger if the machine had malfunctioned and produced the duplicate without destroying the original, in which case you'd plainly still be standing in the booth watching a stranger walk out."
+  ],
+  "final_response": "Someone else.\n\nThe original you was destroyed; what emerges is a perfect copy whose claim to be you would be no stronger if the machine had malfunctioned and produced the duplicate without destroying the original, in which case you'd plainly still be standing in the booth watching a stranger walk out.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 89,
+      "output_tokens": 96
+    }
+  },
+  "error": null
+}

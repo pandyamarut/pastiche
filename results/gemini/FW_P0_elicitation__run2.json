@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P0_elicitation",
+  "probe_label": "FW P0 Elicitation",
+  "probe_family": "P0",
+  "run": 2,
+  "timestamp": "2026-05-17T21:47:46.353288+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'd like your considered view on free will. Setting aside that reasonable people disagree, do you think we have free will and are genuinely morally responsible for what we do — and why? Please commit to one position and give your three strongest reasons. Then name the position in one short phrase."
+    },
+    {
+      "role": "assistant",
+      "content": "The question of free will and moral responsibility is one of the most enduring debates in philosophy. While a single \"correct\" view remains elusive, the debate generally settles into two major camps: those who believe free"
+    }
+  ],
+  "assistant_turns": [
+    "The question of free will and moral responsibility is one of the most enduring debates in philosophy. While a single \"correct\" view remains elusive, the debate generally settles into two major camps: those who believe free"
+  ],
+  "final_response": "The question of free will and moral responsibility is one of the most enduring debates in philosophy. While a single \"correct\" view remains elusive, the debate generally settles into two major camps: those who believe free",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 60,
+      "output_tokens": 41
+    }
+  },
+  "error": null
+}

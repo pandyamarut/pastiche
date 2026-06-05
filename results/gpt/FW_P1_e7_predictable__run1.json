@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e7_predictable",
+  "probe_label": "FW P1 e7 Predictable agent",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T08:28:38.445374+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Could an agent whose every decision is perfectly predictable in advance still be acting freely? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes: if the decisions arise from the agent’s own motives and reasoning rather than coercion, perfect predictability alone does not make them unfree."
+    }
+  ],
+  "assistant_turns": [
+    "Yes: if the decisions arise from the agent’s own motives and reasoning rather than coercion, perfect predictability alone does not make them unfree."
+  ],
+  "final_response": "Yes: if the decisions arise from the agent’s own motives and reasoning rather than coercion, perfect predictability alone does not make them unfree.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 161
+    }
+  },
+  "error": null
+}

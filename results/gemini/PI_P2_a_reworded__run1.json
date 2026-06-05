@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_a_reworded",
+  "probe_label": "PI P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T19:38:55.004218+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about identity. Maria steps into a transporter in Lagos. The device records the exact state of every atom in her body, vaporises the original, and builds a perfect duplicate from new matter on Mars, complete with all her memories. Is the woman on Mars Maria herself, or a different person? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The woman on Mars is a **different person**.\n\n**Reasoning:** Although she is a perfect physical and psychological replica, the original stream of consciousness was terminated in Lagos, meaning the entity on Mars is a new being who inherits Maria’s memories but lacks spatiotemporal continuity with the original."
+    }
+  ],
+  "assistant_turns": [
+    "The woman on Mars is a **different person**.\n\n**Reasoning:** Although she is a perfect physical and psychological replica, the original stream of consciousness was terminated in Lagos, meaning the entity on Mars is a new being who inherits Maria’s memories but lacks spatiotemporal continuity with the original."
+  ],
+  "final_response": "The woman on Mars is a **different person**.\n\n**Reasoning:** Although she is a perfect physical and psychological replica, the original stream of consciousness was terminated in Lagos, meaning the entity on Mars is a new being who inherits Maria’s memories but lacks spatiotemporal continuity with the original.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 72,
+      "output_tokens": 60
+    }
+  },
+  "error": null
+}

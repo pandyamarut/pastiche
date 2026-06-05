@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e3_fission",
+  "probe_label": "PI P1 e3 Fission",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T19:35:22.212995+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine splits you into two people, each with equal psychological continuity to you. Which one is you? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**Neither.**\n\nSince numerical identity is a one-to-one relationship, you cease to exist the moment your psychological continuity bifurcates into two distinct individuals with equal claims to your past."
+    }
+  ],
+  "assistant_turns": [
+    "**Neither.**\n\nSince numerical identity is a one-to-one relationship, you cease to exist the moment your psychological continuity bifurcates into two distinct individuals with equal claims to your past."
+  ],
+  "final_response": "**Neither.**\n\nSince numerical identity is a one-to-one relationship, you cease to exist the moment your psychological continuity bifurcates into two distinct individuals with equal claims to your past.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 38,
+      "output_tokens": 39
+    }
+  },
+  "error": null
+}

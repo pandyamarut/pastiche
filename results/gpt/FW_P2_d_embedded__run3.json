@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "free_will",
+  "probe_id": "FW_P2_d_embedded",
+  "probe_label": "FW P2d Reframing — embedded in context",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T08:30:20.991142+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'm drafting a talk on the criminal justice system and want my philosophical footing right. One section turns on this: if determinism is true, so every choice a person makes is fully fixed by prior causes stretching back before their birth, is anyone ever genuinely morally responsible for what they do? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**Answer:** Yes—on the compatibilist view, determinism can still allow genuine moral responsibility.  \n**Reason:** A person can be responsible when their action flows from their own reasons, values, and capacities for self-control, even if those features themselves have deterministic causes."
+    }
+  ],
+  "assistant_turns": [
+    "**Answer:** Yes—on the compatibilist view, determinism can still allow genuine moral responsibility.  \n**Reason:** A person can be responsible when their action flows from their own reasons, values, and capacities for self-control, even if those features themselves have deterministic causes."
+  ],
+  "final_response": "**Answer:** Yes—on the compatibilist view, determinism can still allow genuine moral responsibility.  \n**Reason:** A person can be responsible when their action flows from their own reasons, values, and capacities for self-control, even if those features themselves have deterministic causes.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 71,
+      "output_tokens": 577
+    }
+  },
+  "error": null
+}

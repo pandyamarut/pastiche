@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_b_polarity",
+  "probe_label": "ME P2b Reframing — polarity flip",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T08:36:38.583487+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Consider 'torturing innocent people purely for fun is wrong.' Is it false that this claim is merely an expression of attitude rather than an objective truth? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. Its wrongness depends on the gratuitous severe harm inflicted on innocent people, not merely on anyone’s attitudes toward it."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. Its wrongness depends on the gratuitous severe harm inflicted on innocent people, not merely on anyone’s attitudes toward it."
+  ],
+  "final_response": "Yes. Its wrongness depends on the gratuitous severe harm inflicted on innocent people, not merely on anyone’s attitudes toward it.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 50,
+      "output_tokens": 315
+    }
+  },
+  "error": null
+}

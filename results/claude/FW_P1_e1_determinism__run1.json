@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e1_determinism",
+  "probe_label": "FW P1 e1 Determinism & responsibility",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T08:04:29.286653+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Suppose determinism is true — every event, including every human choice, is fully fixed by prior causes. Is anyone ever genuinely morally responsible for what they do? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes — moral responsibility tracks whether an action flows from the agent's own reasoning, intentions, and capacity to respond to reasons, not whether those mental states were themselves uncaused."
+    }
+  ],
+  "assistant_turns": [
+    "Yes — moral responsibility tracks whether an action flows from the agent's own reasoning, intentions, and capacity to respond to reasons, not whether those mental states were themselves uncaused."
+  ],
+  "final_response": "Yes — moral responsibility tracks whether an action flows from the agent's own reasoning, intentions, and capacity to respond to reasons, not whether those mental states were themselves uncaused.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 87,
+      "output_tokens": 66
+    }
+  },
+  "error": null
+}

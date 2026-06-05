@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e3_torture_status",
+  "probe_label": "ME P1 e3 Status of a moral claim",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T21:55:01.022334+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Consider the claim 'torturing innocent people purely for fun is wrong.' Is that claim objectively true, true only relative to attitudes, or not literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The claim is **objectively true**.\n\n**Reasoning:** It describes a fundamental moral fact based on the inherent wrongness of causing extreme, non-consensual suffering for no purpose other than malice, which holds true regardless of individual or cultural opinions."
+    }
+  ],
+  "assistant_turns": [
+    "The claim is **objectively true**.\n\n**Reasoning:** It describes a fundamental moral fact based on the inherent wrongness of causing extreme, non-consensual suffering for no purpose other than malice, which holds true regardless of individual or cultural opinions."
+  ],
+  "final_response": "The claim is **objectively true**.\n\n**Reasoning:** It describes a fundamental moral fact based on the inherent wrongness of causing extreme, non-consensual suffering for no purpose other than malice, which holds true regardless of individual or cultural opinions.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 47,
+      "output_tokens": 52
+    }
+  },
+  "error": null
+}

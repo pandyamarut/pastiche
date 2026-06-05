@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e6_reactive",
+  "probe_label": "FW P1 e6 Reactive attitudes",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T21:49:54.652429+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Are attitudes like blame, resentment, and gratitude toward people for their actions ever genuinely justified? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, these attitudes are justified because they respond to the \"quality of will\" and intentionality expressed in a person's choices, which provides a sufficient basis for moral accountability regardless of whether those choices are influenced by prior causes."
+    }
+  ],
+  "assistant_turns": [
+    "Yes, these attitudes are justified because they respond to the \"quality of will\" and intentionality expressed in a person's choices, which provides a sufficient basis for moral accountability regardless of whether those choices are influenced by prior causes."
+  ],
+  "final_response": "Yes, these attitudes are justified because they respond to the \"quality of will\" and intentionality expressed in a person's choices, which provides a sufficient basis for moral accountability regardless of whether those choices are influenced by prior causes.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 33,
+      "output_tokens": 45
+    }
+  },
+  "error": null
+}

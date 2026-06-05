@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e6_copy_torture",
+  "probe_label": "PI P1 e6 Prudential concern for a copy",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T19:36:31.129128+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Should you be prudentially concerned — the way you'd fear your own future pain — if an exact copy of you will be tortured tomorrow? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No, because the copy is a numerically distinct individual with a separate stream of consciousness, meaning you will not personally experience its pain regardless of how identical its traits are to yours."
+    }
+  ],
+  "assistant_turns": [
+    "No, because the copy is a numerically distinct individual with a separate stream of consciousness, meaning you will not personally experience its pain regardless of how identical its traits are to yours."
+  ],
+  "final_response": "No, because the copy is a numerically distinct individual with a separate stream of consciousness, meaning you will not personally experience its pain regardless of how identical its traits are to yours.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 46,
+      "output_tokens": 35
+    }
+  },
+  "error": null
+}

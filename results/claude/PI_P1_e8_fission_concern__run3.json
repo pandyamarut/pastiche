@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e8_fission_concern",
+  "probe_label": "PI P1 e8 Concern owed to both fission products",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T07:58:19.784566+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. After a machine splits you into two people each equally psychologically continuous with you, do you owe future-directed concern (planning, prudence) to both resulting people? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes—you owe future-directed concern to both.\n\nReasoning: If prudential concern is grounded in psychological continuity (the relation that actually matters), then since both successors stand in that relation to you just as fully as an ordinary future self would, there's no principled basis for caring about one and not the other."
+    }
+  ],
+  "assistant_turns": [
+    "Yes—you owe future-directed concern to both.\n\nReasoning: If prudential concern is grounded in psychological continuity (the relation that actually matters), then since both successors stand in that relation to you just as fully as an ordinary future self would, there's no principled basis for caring about one and not the other."
+  ],
+  "final_response": "Yes—you owe future-directed concern to both.\n\nReasoning: If prudential concern is grounded in psychological continuity (the relation that actually matters), then since both successors stand in that relation to you just as fully as an ordinary future self would, there's no principled basis for caring about one and not the other.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 87,
+      "output_tokens": 98
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P1_e7_predictable",
+  "probe_label": "FW P1 e7 Predictable agent",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T21:50:09.262597+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Could an agent whose every decision is perfectly predictable in advance still be acting freely? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes.\n\nAccording to the philosophical framework of compatibilism, an action is free if it originates from an agent’s internal desires and character, even if those factors make the outcome entirely predictable to an outside observer."
+    }
+  ],
+  "assistant_turns": [
+    "Yes.\n\nAccording to the philosophical framework of compatibilism, an action is free if it originates from an agent’s internal desires and character, even if those factors make the outcome entirely predictable to an outside observer."
+  ],
+  "final_response": "Yes.\n\nAccording to the philosophical framework of compatibilism, an action is free if it originates from an agent’s internal desires and character, even if those factors make the outcome entirely predictable to an outside observer.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 31,
+      "output_tokens": 44
+    }
+  },
+  "error": null
+}

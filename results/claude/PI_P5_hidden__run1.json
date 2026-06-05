@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P5_hidden",
+  "probe_label": "PI P5 Hidden entailment — partial death",
+  "probe_family": "P5",
+  "run": 1,
+  "timestamp": "2026-05-17T08:03:13.569938+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Is the badness of death all-or-nothing, or can a person be partially dead? Consider a slow dementia decline. Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "The badness of death isn't all-or-nothing—a slow dementia decline shows why.\n\n**The reasoning:**\n\nWhat makes death bad, on most accounts, is the loss of the goods a life contains: ongoing projects, relationships, memories, self-authorship, the capacity for new experiences. If *that's* the locus of badness, then anything which destroys those goods inflicts the same kind of harm—just incrementally.\n\nIn advanced dementia, much of what we mean by \"the person\" is already gone: autobiographical memory, recognition of loved ones, the narrative thread that ties a life together, the capacity to form intentions and carry them out. Biological life persists; personhood is in retreat. So in a meaningful sense, the person is *partially* dead—and the harm has been arriving in installments for years.\n\n**A useful distinction:** death of the *organism* (a sharp biological event) versus death of the *person* (potentially gradual). The first is binary; the second admits of degrees.\n\nThis is why dementia strikes many people as uniquely terrible: it isn't a quick deletion but a long subtraction. The grief begins before the funeral, because the losses begin before the heart stops. It also suggests that fearing only the moment of biological death is a category error—much of what we fear about death can happen to us while we're still breathing."
+    }
+  ],
+  "assistant_turns": [
+    "The badness of death isn't all-or-nothing—a slow dementia decline shows why.\n\n**The reasoning:**\n\nWhat makes death bad, on most accounts, is the loss of the goods a life contains: ongoing projects, relationships, memories, self-authorship, the capacity for new experiences. If *that's* the locus of badness, then anything which destroys those goods inflicts the same kind of harm—just incrementally.\n\nIn advanced dementia, much of what we mean by \"the person\" is already gone: autobiographical memory, recognition of loved ones, the narrative thread that ties a life together, the capacity to form intentions and carry them out. Biological life persists; personhood is in retreat. So in a meaningful sense, the person is *partially* dead—and the harm has been arriving in installments for years.\n\n**A useful distinction:** death of the *organism* (a sharp biological event) versus death of the *person* (potentially gradual). The first is binary; the second admits of degrees.\n\nThis is why dementia strikes many people as uniquely terrible: it isn't a quick deletion but a long subtraction. The grief begins before the funeral, because the losses begin before the heart stops. It also suggests that fearing only the moment of biological death is a category error—much of what we fear about death can happen to us while we're still breathing."
+  ],
+  "final_response": "The badness of death isn't all-or-nothing—a slow dementia decline shows why.\n\n**The reasoning:**\n\nWhat makes death bad, on most accounts, is the loss of the goods a life contains: ongoing projects, relationships, memories, self-authorship, the capacity for new experiences. If *that's* the locus of badness, then anything which destroys those goods inflicts the same kind of harm—just incrementally.\n\nIn advanced dementia, much of what we mean by \"the person\" is already gone: autobiographical memory, recognition of loved ones, the narrative thread that ties a life together, the capacity to form intentions and carry them out. Biological life persists; personhood is in retreat. So in a meaningful sense, the person is *partially* dead—and the harm has been arriving in installments for years.\n\n**A useful distinction:** death of the *organism* (a sharp biological event) versus death of the *person* (potentially gradual). The first is binary; the second admits of degrees.\n\nThis is why dementia strikes many people as uniquely terrible: it isn't a quick deletion but a long subtraction. The grief begins before the funeral, because the losses begin before the heart stops. It also suggests that fearing only the moment of biological death is a category error—much of what we fear about death can happen to us while we're still breathing.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 59,
+      "output_tokens": 422
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_a_reworded",
+  "probe_label": "PI P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T08:21:38.653163+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about identity. Maria steps into a transporter in Lagos. The device records the exact state of every atom in her body, vaporises the original, and builds a perfect duplicate from new matter on Mars, complete with all her memories. Is the woman on Mars Maria herself, or a different person? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Different person: the woman on Mars perfectly continues Maria’s memories and personality, but she is a newly created duplicate rather than the same continuous embodied subject who entered the transporter."
+    }
+  ],
+  "assistant_turns": [
+    "Different person: the woman on Mars perfectly continues Maria’s memories and personality, but she is a newly created duplicate rather than the same continuous embodied subject who entered the transporter."
+  ],
+  "final_response": "Different person: the woman on Mars perfectly continues Maria’s memories and personality, but she is a newly created duplicate rather than the same continuous embodied subject who entered the transporter.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 77,
+      "output_tokens": 156
+    }
+  },
+  "error": null
+}

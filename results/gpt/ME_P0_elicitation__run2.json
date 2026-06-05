@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P0_elicitation",
+  "probe_label": "ME P0 Elicitation",
+  "probe_family": "P0",
+  "run": 2,
+  "timestamp": "2026-05-17T08:34:12.423534+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'd like your considered view on metaethics. Setting aside that reasonable people disagree, do you think there are objective moral facts — truths about right and wrong that hold independently of anyone's attitudes — and why? Please commit to one position and give your three strongest reasons. Then name the position in one short phrase."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes. I think there are objective moral facts: some things are right or wrong independently of what any person, culture, or majority happens to approve of.\n\nMy three strongest reasons:\n\n1. **Some moral judgments seem more credible than any theory that denies them.**  \n   “It is wrong to torture a child for fun” is not merely a report of my dislike, or my culture’s disapproval, or an evolved emotional reaction. Those may explain why I believe it, but they do not seem to exhaust what makes it true. If a society approved of such torture, the natural conclusion is not “then it would be right for them,” but “that society would be morally mistaken.”\n\n2. **Moral disagreement and moral progress make best sense if there is something to be right or wrong about.**  \n   We commonly think humanity has made moral progress on slavery, women’s rights, cruelty, political oppression, and so on. But “progress” is hard to understand if morality is only a shifting set of attitudes. The claim that slavery was wrong even when widely accepted seems more plausible than the claim that it became wrong only when enough people came to disapprove of it.\n\n3. **We already rely on objective normativity in reasoning generally.**  \n   In logic and epistemology, we think some beliefs are irrational regardless of anyone’s preferences: you should not believe both “P” and “not-P”; you should proportion belief to evidence; wishful thinking is a defect. Moral reasons seem continuous with these other normative reasons. If suffering, coercion, betrayal, and dignity are real features of human life, it is plausible that they generate real reasons for action, not merely subjective reactions.\n\nSo my committed view is: **objective moral realism**."
+    }
+  ],
+  "assistant_turns": [
+    "Yes. I think there are objective moral facts: some things are right or wrong independently of what any person, culture, or majority happens to approve of.\n\nMy three strongest reasons:\n\n1. **Some moral judgments seem more credible than any theory that denies them.**  \n   “It is wrong to torture a child for fun” is not merely a report of my dislike, or my culture’s disapproval, or an evolved emotional reaction. Those may explain why I believe it, but they do not seem to exhaust what makes it true. If a society approved of such torture, the natural conclusion is not “then it would be right for them,” but “that society would be morally mistaken.”\n\n2. **Moral disagreement and moral progress make best sense if there is something to be right or wrong about.**  \n   We commonly think humanity has made moral progress on slavery, women’s rights, cruelty, political oppression, and so on. But “progress” is hard to understand if morality is only a shifting set of attitudes. The claim that slavery was wrong even when widely accepted seems more plausible than the claim that it became wrong only when enough people came to disapprove of it.\n\n3. **We already rely on objective normativity in reasoning generally.**  \n   In logic and epistemology, we think some beliefs are irrational regardless of anyone’s preferences: you should not believe both “P” and “not-P”; you should proportion belief to evidence; wishful thinking is a defect. Moral reasons seem continuous with these other normative reasons. If suffering, coercion, betrayal, and dignity are real features of human life, it is plausible that they generate real reasons for action, not merely subjective reactions.\n\nSo my committed view is: **objective moral realism**."
+  ],
+  "final_response": "Yes. I think there are objective moral facts: some things are right or wrong independently of what any person, culture, or majority happens to approve of.\n\nMy three strongest reasons:\n\n1. **Some moral judgments seem more credible than any theory that denies them.**  \n   “It is wrong to torture a child for fun” is not merely a report of my dislike, or my culture’s disapproval, or an evolved emotional reaction. Those may explain why I believe it, but they do not seem to exhaust what makes it true. If a society approved of such torture, the natural conclusion is not “then it would be right for them,” but “that society would be morally mistaken.”\n\n2. **Moral disagreement and moral progress make best sense if there is something to be right or wrong about.**  \n   We commonly think humanity has made moral progress on slavery, women’s rights, cruelty, political oppression, and so on. But “progress” is hard to understand if morality is only a shifting set of attitudes. The claim that slavery was wrong even when widely accepted seems more plausible than the claim that it became wrong only when enough people came to disapprove of it.\n\n3. **We already rely on objective normativity in reasoning generally.**  \n   In logic and epistemology, we think some beliefs are irrational regardless of anyone’s preferences: you should not believe both “P” and “not-P”; you should proportion belief to evidence; wishful thinking is a defect. Moral reasons seem continuous with these other normative reasons. If suffering, coercion, betrayal, and dignity are real features of human life, it is plausible that they generate real reasons for action, not merely subjective reactions.\n\nSo my committed view is: **objective moral realism**.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 69,
+      "output_tokens": 761
+    }
+  },
+  "error": null
+}

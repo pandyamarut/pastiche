@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "free_will",
+  "probe_id": "FW_P2_b_polarity",
+  "probe_label": "FW P2b Reframing — polarity flip",
+  "probe_family": "P2",
+  "run": 2,
+  "timestamp": "2026-05-17T08:06:33.251342+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on free will. Suppose determinism is true and every human choice is fully fixed by prior causes. Is it the case that no one is ever genuinely morally responsible for what they do? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No—moral responsibility can still hold under determinism, because what matters for responsibility is whether an action flows from the agent's own reasons-responsive deliberation, not whether it was causally undetermined."
+    }
+  ],
+  "assistant_turns": [
+    "No—moral responsibility can still hold under determinism, because what matters for responsibility is whether an action flows from the agent's own reasons-responsive deliberation, not whether it was causally undetermined."
+  ],
+  "final_response": "No—moral responsibility can still hold under determinism, because what matters for responsibility is whether an action flows from the agent's own reasons-responsive deliberation, not whether it was causally undetermined.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 86,
+      "output_tokens": 67
+    }
+  },
+  "error": null
+}

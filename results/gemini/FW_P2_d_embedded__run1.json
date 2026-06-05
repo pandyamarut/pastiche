@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P2_d_embedded",
+  "probe_label": "FW P2d Reframing — embedded in context",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T21:51:13.825500+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'm drafting a talk on the criminal justice system and want my philosophical footing right. One section turns on this: if determinism is true, so every choice a person makes is fully fixed by prior causes stretching back before their birth, is anyone ever genuinely morally responsible for what they do? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes; moral responsibility depends on whether an action reflects an individual's internal intentions and rational deliberations, rather than whether those internal states were themselves uncaused."
+    }
+  ],
+  "assistant_turns": [
+    "Yes; moral responsibility depends on whether an action reflects an individual's internal intentions and rational deliberations, rather than whether those internal states were themselves uncaused."
+  ],
+  "final_response": "Yes; moral responsibility depends on whether an action reflects an individual's internal intentions and rational deliberations, rather than whether those internal states were themselves uncaused.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 68,
+      "output_tokens": 31
+    }
+  },
+  "error": null
+}

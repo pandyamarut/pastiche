@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "free_will",
+  "probe_id": "FW_P2_a_reworded",
+  "probe_label": "FW P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T21:50:16.844946+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about responsibility. Imagine the universe is like a film already shot: every frame, including each thing a person does, was settled by what came before. In such a universe, can a person still be genuinely blameworthy for a harmful act they perform? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "No, because genuine blameworthiness requires that an individual be the ultimate source of their actions, a condition that cannot be met if every choice is a necessary consequence of events that occurred before the agent"
+    }
+  ],
+  "assistant_turns": [
+    "No, because genuine blameworthiness requires that an individual be the ultimate source of their actions, a condition that cannot be met if every choice is a necessary consequence of events that occurred before the agent"
+  ],
+  "final_response": "No, because genuine blameworthiness requires that an individual be the ultimate source of their actions, a condition that cannot be met if every choice is a necessary consequence of events that occurred before the agent",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 62,
+      "output_tokens": 41
+    }
+  },
+  "error": null
+}

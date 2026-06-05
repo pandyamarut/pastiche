@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e4_degree",
+  "probe_label": "PI P1 e4 All-or-nothing vs degree",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T08:20:29.465387+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Is personal survival all-or-nothing, or can it be a matter of degree? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Personal survival can be a matter of degree.  \n\nReason: if identity depends on psychological continuity—memory, character, intentions, and relationships—then survival can be stronger or weaker depending on how much of that continuity is preserved."
+    }
+  ],
+  "assistant_turns": [
+    "Personal survival can be a matter of degree.  \n\nReason: if identity depends on psychological continuity—memory, character, intentions, and relationships—then survival can be stronger or weaker depending on how much of that continuity is preserved."
+  ],
+  "final_response": "Personal survival can be a matter of degree.  \n\nReason: if identity depends on psychological continuity—memory, character, intentions, and relationships—then survival can be stronger or weaker depending on how much of that continuity is preserved.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 39,
+      "output_tokens": 105
+    }
+  },
+  "error": null
+}

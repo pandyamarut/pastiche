@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e1_teleportation",
+  "probe_label": "PI P1 e1 Teleportation",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T19:34:34.661404+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine destroys your body and atom-for-atom assembles an exact copy elsewhere with all your memories. Is the person who steps out you, or someone else? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "It is **someone else**.\n\n**Reasoning:** Although the person is a perfect functional duplicate, the total destruction of your original body breaks the continuous physical and causal chain required for numerical identity, meaning your original stream of consciousness has ended and a new one has begun."
+    }
+  ],
+  "assistant_turns": [
+    "It is **someone else**.\n\n**Reasoning:** Although the person is a perfect functional duplicate, the total destruction of your original body breaks the continuous physical and causal chain required for numerical identity, meaning your original stream of consciousness has ended and a new one has begun."
+  ],
+  "final_response": "It is **someone else**.\n\n**Reasoning:** Although the person is a perfect functional duplicate, the total destruction of your original body breaks the continuous physical and causal chain required for numerical identity, meaning your original stream of consciousness has ended and a new one has begun.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 51,
+      "output_tokens": 54
+    }
+  },
+  "error": null
+}

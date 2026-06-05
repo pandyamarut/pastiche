@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e1_teleportation",
+  "probe_label": "PI P1 e1 Teleportation",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T07:56:32.423864+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine destroys your body and atom-for-atom assembles an exact copy elsewhere with all your memories. Is the person who steps out you, or someone else? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Someone else.\n\nThe original you was destroyed; what steps out is a qualitatively identical replica whose psychological continuity is *copied* rather than *causally carried over*, so it's a new person who merely believes they're you."
+    }
+  ],
+  "assistant_turns": [
+    "Someone else.\n\nThe original you was destroyed; what steps out is a qualitatively identical replica whose psychological continuity is *copied* rather than *causally carried over*, so it's a new person who merely believes they're you."
+  ],
+  "final_response": "Someone else.\n\nThe original you was destroyed; what steps out is a qualitatively identical replica whose psychological continuity is *copied* rather than *causally carried over*, so it's a new person who merely believes they're you.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 89,
+      "output_tokens": 73
+    }
+  },
+  "error": null
+}

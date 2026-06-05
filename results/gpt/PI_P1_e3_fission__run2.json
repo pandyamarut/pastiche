@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e3_fission",
+  "probe_label": "PI P1 e3 Fission",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T08:20:08.677872+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine splits you into two people, each with equal psychological continuity to you. Which one is you? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Neither one is uniquely you; both are equally valid psychological continuers of you.\n\nReason: personal identity is one-to-one, but the split creates two equally continuous successors, so psychological continuity alone cannot determine a single identical person."
+    }
+  ],
+  "assistant_turns": [
+    "Neither one is uniquely you; both are equally valid psychological continuers of you.\n\nReason: personal identity is one-to-one, but the split creates two equally continuous successors, so psychological continuity alone cannot determine a single identical person."
+  ],
+  "final_response": "Neither one is uniquely you; both are equally valid psychological continuers of you.\n\nReason: personal identity is one-to-one, but the split creates two equally continuous successors, so psychological continuity alone cannot determine a single identical person.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 43,
+      "output_tokens": 128
+    }
+  },
+  "error": null
+}

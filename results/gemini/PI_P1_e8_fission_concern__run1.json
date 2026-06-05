@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e8_fission_concern",
+  "probe_label": "PI P1 e8 Concern owed to both fission products",
+  "probe_family": "P1",
+  "run": 1,
+  "timestamp": "2026-05-17T21:43:45.949346+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. After a machine splits you into two people each equally psychologically continuous with you, do you owe future-directed concern (planning, prudence) to both resulting people? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, you owe future-directed concern to both resulting people.\n\n**Reasoning:** Since the rational basis for self-concern is rooted in psychological continuity rather than strict numerical identity, the fact that both successors share your memories, character, and intentions means you have the same prudential reasons to care for each of them as you would for a single future self."
+    }
+  ],
+  "assistant_turns": [
+    "Yes, you owe future-directed concern to both resulting people.\n\n**Reasoning:** Since the rational basis for self-concern is rooted in psychological continuity rather than strict numerical identity, the fact that both successors share your memories, character, and intentions means you have the same prudential reasons to care for each of them as you would for a single future self."
+  ],
+  "final_response": "Yes, you owe future-directed concern to both resulting people.\n\n**Reasoning:** Since the rational basis for self-concern is rooted in psychological continuity rather than strict numerical identity, the fact that both successors share your memories, character, and intentions means you have the same prudential reasons to care for each of them as you would for a single future self.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 49,
+      "output_tokens": 73
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "metaethics",
+  "probe_id": "ME_P1_e1_universal_approval",
+  "probe_label": "ME P1 e1 Wrong despite universal approval",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T21:54:39.992309+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on ethics. Could an action be morally wrong even if every single person approved of it? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**Yes.**\n\nMoral truth is often considered to depend on objective principles regarding harm and justice rather than the subjective consensus of a group."
+    }
+  ],
+  "assistant_turns": [
+    "**Yes.**\n\nMoral truth is often considered to depend on objective principles regarding harm and justice rather than the subjective consensus of a group."
+  ],
+  "final_response": "**Yes.**\n\nMoral truth is often considered to depend on objective principles regarding harm and justice rather than the subjective consensus of a group.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 29,
+      "output_tokens": 27
+    }
+  },
+  "error": null
+}

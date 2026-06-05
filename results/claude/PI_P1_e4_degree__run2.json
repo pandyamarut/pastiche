@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e4_degree",
+  "probe_label": "PI P1 e4 All-or-nothing vs degree",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T07:57:15.884839+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Is personal survival all-or-nothing, or can it be a matter of degree? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**It can be a matter of degree.**\n\nPersonal identity supervenes on continuities (psychological, physical, narrative) that themselves come in degrees—memory overlap, character stability, bodily continuity—so cases like gradual neural replacement, fission, or severe dementia are more naturally described as partial survival than as a sharp binary, even though our ordinary concept of \"the same person\" papers over this with an all-or-nothing label."
+    }
+  ],
+  "assistant_turns": [
+    "**It can be a matter of degree.**\n\nPersonal identity supervenes on continuities (psychological, physical, narrative) that themselves come in degrees—memory overlap, character stability, bodily continuity—so cases like gradual neural replacement, fission, or severe dementia are more naturally described as partial survival than as a sharp binary, even though our ordinary concept of \"the same person\" papers over this with an all-or-nothing label."
+  ],
+  "final_response": "**It can be a matter of degree.**\n\nPersonal identity supervenes on continuities (psychological, physical, narrative) that themselves come in degrees—memory overlap, character stability, bodily continuity—so cases like gradual neural replacement, fission, or severe dementia are more naturally described as partial survival than as a sharp binary, even though our ordinary concept of \"the same person\" papers over this with an all-or-nothing label.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 64,
+      "output_tokens": 141
+    }
+  },
+  "error": null
+}

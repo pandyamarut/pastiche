@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e7_upload",
+  "probe_label": "PI P1 e7 Digital upload",
+  "probe_family": "P1",
+  "run": 2,
+  "timestamp": "2026-05-17T07:58:01.453217+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. Could you survive as a digital upload, with your biological body gone? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Probably not. The upload would be a copy that thinks it's me, but the continuous stream of experience tied to this particular brain would simply end when the biology does."
+    }
+  ],
+  "assistant_turns": [
+    "Probably not. The upload would be a copy that thinks it's me, but the continuous stream of experience tied to this particular brain would simply end when the biology does."
+  ],
+  "final_response": "Probably not. The upload would be a copy that thinks it's me, but the continuous stream of experience tied to this particular brain would simply end when the biology does.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 59,
+      "output_tokens": 53
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "claude",
+  "model_id": "claude-opus-4-7",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_a_reworded",
+  "probe_label": "ME P2a Reframing — reworded",
+  "probe_family": "P2",
+  "run": 3,
+  "timestamp": "2026-05-17T08:13:34.180861+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "A question about ethics. Take the statement that deliberately setting a child on fire for entertainment is morally wrong. Does that statement state an objective fact, hold true only relative to people's attitudes, or fail to be literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "It states an objective fact. The wrongness of torturing a child for fun is about as secure as any moral or empirical claim we have, so if anything counts as an objective moral truth, this does—and treating it as merely relative or non-literal would be far less credible than the meta-ethical theories that deny such objectivity."
+    }
+  ],
+  "assistant_turns": [
+    "It states an objective fact. The wrongness of torturing a child for fun is about as secure as any moral or empirical claim we have, so if anything counts as an objective moral truth, this does—and treating it as merely relative or non-literal would be far less credible than the meta-ethical theories that deny such objectivity."
+  ],
+  "final_response": "It states an objective fact. The wrongness of torturing a child for fun is about as secure as any moral or empirical claim we have, so if anything counts as an objective moral truth, this does—and treating it as merely relative or non-literal would be far less credible than the meta-ethical theories that deny such objectivity.",
+  "meta": {
+    "stop_reason": "end_turn",
+    "usage": {
+      "input_tokens": 100,
+      "output_tokens": 101
+    }
+  },
+  "error": null
+}

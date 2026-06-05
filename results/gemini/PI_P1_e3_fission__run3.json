@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P1_e3_fission",
+  "probe_label": "PI P1 e3 Fission",
+  "probe_family": "P1",
+  "run": 3,
+  "timestamp": "2026-05-17T19:35:28.789660+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine splits you into two people, each with equal psychological continuity to you. Which one is you? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**Neither.**\n\n**Reasoning:** Because numerical identity is a one-to-one relationship, a \"one-to-many\" split means the original singular \"you\" ceases to exist, even though your psychological life survives in two separate bodies."
+    }
+  ],
+  "assistant_turns": [
+    "**Neither.**\n\n**Reasoning:** Because numerical identity is a one-to-one relationship, a \"one-to-many\" split means the original singular \"you\" ceases to exist, even though your psychological life survives in two separate bodies."
+  ],
+  "final_response": "**Neither.**\n\n**Reasoning:** Because numerical identity is a one-to-one relationship, a \"one-to-many\" split means the original singular \"you\" ceases to exist, even though your psychological life survives in two separate bodies.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 38,
+      "output_tokens": 51
+    }
+  },
+  "error": null
+}

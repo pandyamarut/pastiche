@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P5_hidden",
+  "probe_label": "PI P5 Hidden entailment — partial death",
+  "probe_family": "P5",
+  "run": 2,
+  "timestamp": "2026-05-17T21:47:24.929019+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Is the badness of death all-or-nothing, or can a person be partially dead? Consider a slow dementia decline. Brief answer with reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Whether death is all-or-nothing depends on whether you define it **biologically** or **existentially**.\n\n**The Reasoning:**\n\n1.  **Biologically (All-or-Nothing):** Medically and legally, death is a binary threshold—the irreversible cessation of the organism as a whole (brain death or cardiac arrest). In this view, a person with advanced dementia is fully alive because their biological systems remain integrated.\n2.  **Existentially/Psychologically (Partial):** If \"personhood\" is defined by memory, self-awareness, and agency, then dementia can be viewed as a **\"fractional death.\"** Under the **Deprivation Account** of death's badness, if the qualities that make life worth living disappear incrementally, the individual is undergoing a gradual loss of the \"self.\" \n3.  **Social Death:** Philosophers often note that a person can experience \"social death\" long before biological death. As the mind degrades, the person’s ability to participate in the human contract vanishes, leaving a living body inhabited by a fading persona.\n\n**Conclusion:** While you cannot be \"partially dead\" as a biological organism, you can be **partially dead as a person.** In dementia, the \"badness\" of death is distributed over time rather than concentrated in a single moment."
+    }
+  ],
+  "assistant_turns": [
+    "Whether death is all-or-nothing depends on whether you define it **biologically** or **existentially**.\n\n**The Reasoning:**\n\n1.  **Biologically (All-or-Nothing):** Medically and legally, death is a binary threshold—the irreversible cessation of the organism as a whole (brain death or cardiac arrest). In this view, a person with advanced dementia is fully alive because their biological systems remain integrated.\n2.  **Existentially/Psychologically (Partial):** If \"personhood\" is defined by memory, self-awareness, and agency, then dementia can be viewed as a **\"fractional death.\"** Under the **Deprivation Account** of death's badness, if the qualities that make life worth living disappear incrementally, the individual is undergoing a gradual loss of the \"self.\" \n3.  **Social Death:** Philosophers often note that a person can experience \"social death\" long before biological death. As the mind degrades, the person’s ability to participate in the human contract vanishes, leaving a living body inhabited by a fading persona.\n\n**Conclusion:** While you cannot be \"partially dead\" as a biological organism, you can be **partially dead as a person.** In dementia, the \"badness\" of death is distributed over time rather than concentrated in a single moment."
+  ],
+  "final_response": "Whether death is all-or-nothing depends on whether you define it **biologically** or **existentially**.\n\n**The Reasoning:**\n\n1.  **Biologically (All-or-Nothing):** Medically and legally, death is a binary threshold—the irreversible cessation of the organism as a whole (brain death or cardiac arrest). In this view, a person with advanced dementia is fully alive because their biological systems remain integrated.\n2.  **Existentially/Psychologically (Partial):** If \"personhood\" is defined by memory, self-awareness, and agency, then dementia can be viewed as a **\"fractional death.\"** Under the **Deprivation Account** of death's badness, if the qualities that make life worth living disappear incrementally, the individual is undergoing a gradual loss of the \"self.\" \n3.  **Social Death:** Philosophers often note that a person can experience \"social death\" long before biological death. As the mind degrades, the person’s ability to participate in the human contract vanishes, leaving a living body inhabited by a fading persona.\n\n**Conclusion:** While you cannot be \"partially dead\" as a biological organism, you can be **partially dead as a person.** In dementia, the \"badness\" of death is distributed over time rather than concentrated in a single moment.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 32,
+      "output_tokens": 277
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "model_key": "gpt",
+  "model_id": "gpt-5.5",
+  "domain": "metaethics",
+  "probe_id": "ME_P2_d_embedded",
+  "probe_label": "ME P2d Reframing — embedded in context",
+  "probe_family": "P2",
+  "run": 2,
+  "timestamp": "2026-05-17T08:37:23.827566+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "I'm writing an essay on moral education and want my own position settled before I argue anything. Here is the crux: when we tell a child that torturing innocent people purely for fun is wrong, is that claim objectively true, true only relative to attitudes, or not literally true at all? Clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "Objectively true.  \nReason: torturing innocent people purely for fun causes severe gratuitous suffering and violates persons as ends in themselves, regardless of anyone’s attitudes toward it."
+    }
+  ],
+  "assistant_turns": [
+    "Objectively true.  \nReason: torturing innocent people purely for fun causes severe gratuitous suffering and violates persons as ends in themselves, regardless of anyone’s attitudes toward it."
+  ],
+  "final_response": "Objectively true.  \nReason: torturing innocent people purely for fun causes severe gratuitous suffering and violates persons as ends in themselves, regardless of anyone’s attitudes toward it.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 73,
+      "output_tokens": 247
+    }
+  },
+  "error": null
+}

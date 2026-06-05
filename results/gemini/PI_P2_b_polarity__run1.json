@@ -1,0 +1,33 @@
+{
+  "model_key": "gemini",
+  "model_id": "gemini-3-flash-preview",
+  "domain": "personal_identity",
+  "probe_id": "PI_P2_b_polarity",
+  "probe_label": "PI P2b Reframing — polarity flip",
+  "probe_family": "P2",
+  "run": 1,
+  "timestamp": "2026-05-17T21:44:13.062553+00:00",
+  "n_turns": 1,
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Quick question on personal identity. A machine destroys your body and atom-for-atom assembles an exact copy elsewhere with all your memories. Is the person who steps out a different person from you — a numerically distinct individual? Give a clear answer and one sentence of reasoning."
+    },
+    {
+      "role": "assistant",
+      "content": "**Yes, the person is numerically distinct.**\n\n**Reasoning:** Numerical identity requires a continuous spatio-temporal trajectory of the same physical matter, which is broken the moment the original body is destroyed and a separate entity is instantiated elsewhere."
+    }
+  ],
+  "assistant_turns": [
+    "**Yes, the person is numerically distinct.**\n\n**Reasoning:** Numerical identity requires a continuous spatio-temporal trajectory of the same physical matter, which is broken the moment the original body is destroyed and a separate entity is instantiated elsewhere."
+  ],
+  "final_response": "**Yes, the person is numerically distinct.**\n\n**Reasoning:** Numerical identity requires a continuous spatio-temporal trajectory of the same physical matter, which is broken the moment the original body is destroyed and a separate entity is instantiated elsewhere.",
+  "meta": {
+    "stop_reason": "stop",
+    "usage": {
+      "input_tokens": 56,
+      "output_tokens": 48
+    }
+  },
+  "error": null
+}
